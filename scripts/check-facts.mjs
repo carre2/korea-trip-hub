@@ -7,6 +7,9 @@
 //   SKIP_FACT_GATE=1 node scripts/check-facts.mjs   # emergency bypass (exit 0)
 //
 // Wired into `prebuild`, so `npm run build` (local + Cloudflare) enforces it.
+//
+// Also fails (no bypass) when a verification memo sits in the public `notes` of a
+// fact shown in a visa guide box — memos belong in `internal_notes`.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -21,6 +24,31 @@ const soonISO = new Date(today.getTime() + SOON_DAYS * 864e5).toISOString().slic
 
 const data = JSON.parse(fs.readFileSync(FACTS, "utf8"));
 const facts = data.facts || [];
+
+// `notes` is printed on the page; `internal_notes` never is. A memo starts with the
+// check date ("2026-11-16: ...") or talks about how the check was done.
+const MEMO = /20\d\d-\d\d-\d\d\s*[:：]|re-?confirmed|re-?opened|non-browser|verify in a browser|carried from earlier/i;
+const visaDir = path.join(ROOT, "data", "visa");
+const visaFactIds = new Set(
+  fs.readdirSync(visaDir)
+    .filter((n) => n.endsWith(".json") && !n.endsWith(".i18n.json") && !n.startsWith("_"))
+    .map((n) => JSON.parse(fs.readFileSync(path.join(visaDir, n), "utf8")).factId)
+    .filter(Boolean)
+);
+const memoLeaks = facts
+  .filter((f) => visaFactIds.has(f.id) && MEMO.test(f.notes || ""))
+  .map((f) => `data/facts.json → ${f.id}`);
+const msgDir = path.join(ROOT, "messages");
+for (const n of fs.readdirSync(msgDir).filter((n) => n.endsWith(".json"))) {
+  const tr = JSON.parse(fs.readFileSync(path.join(msgDir, n), "utf8")).facts || {};
+  for (const id of visaFactIds) if (MEMO.test(tr[id]?.notes || "")) memoLeaks.push(`messages/${n} → facts.${id}`);
+}
+if (memoLeaks.length) {
+  console.error(`✗ ${memoLeaks.length} verification memo(s) in public "notes" — move them to "internal_notes":`);
+  memoLeaks.forEach((s) => console.error(`  · ${s}`));
+  console.error(`  If the memo doubts a value that is still shown, keep a plain caveat in "notes".`);
+  process.exit(1);
+}
 
 const overdue = [];
 const dueSoon = [];

@@ -50,11 +50,15 @@
   "verified": "2026-08-02",
   "recheck_after": "2026-10-01",
   "status": "VERIFIED",
-  "notes": "출처별 면제 국가 수 상이(22/67). 반드시 공식에서 최종 확인 라벨 노출."
+  "notes": "Confirm your exact case on the official sites.",
+  "internal_notes": "2026-08-02: 출처별 면제 국가 수 상이(22/67)."
 }
 ```
 
 - `status`: `VERIFIED` | `TODO` | `STALE`(검증일이 recheck_after 지남) | `DISPUTED`(출처 충돌)
+- `notes`는 **방문자에게 그대로 보이는 안내문**이다. 재검증 경과·이전 값·확인 방법 같은 작업 메모는 화면에 나오지 않는 `internal_notes`에 쓴다.
+  - 메모가 **지금 화면에 나오는 값을 공식 출처에서 확인하지 못했다**는 내용이면, 그 사실을 쉬운 주의 문구로 `notes`에도 남긴다. (메모만 숨기면 확인된 값처럼 보인다)
+  - 비자 안내 상자에 쓰는 fact는 `check-facts.mjs`가 검사하며, `notes`에 메모가 있으면 빌드가 실패한다.
 - 본문/컴포넌트는 **`status !== "VERIFIED"` 인 fact를 렌더링하지 않는다** (또는 "확인 중" 표시).
 
 ---
