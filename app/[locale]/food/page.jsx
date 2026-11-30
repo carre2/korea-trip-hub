@@ -102,7 +102,7 @@ export default function Food({ params }) {
           <a className="btn ghost" href={`/${locale}/#planner`}>✨ {m.hero.build}</a>
         </div>
 
-        <FindTopEats m={m} />
+        <FindTopEats m={m} locale={locale} />
 
         <h3 style={{ fontSize: 18, fontWeight: 800, margin: "8px 0 14px" }}>🍜 {t.eat}</h3>
         <div className="grid g4">
@@ -123,7 +123,7 @@ export default function Food({ params }) {
           icon="👩‍🍳"
           label="Book a Korean cooking class or food tour"
           sub="Make kimchi, tteokbokki & more — or join a market food tour"
-          url={klookSearch("Korea cooking class food tour")}
+          url={klookSearch("Korea cooking class food tour", locale)}
           disclose
         />
 

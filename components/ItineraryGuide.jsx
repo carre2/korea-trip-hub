@@ -57,11 +57,11 @@ export default function ItineraryGuide({ it, locale, ui }) {
         <h2>{L.bookTrip || "Book this trip"}</h2>
         <div className="stay-links">
           {it.cities.map((ck) => (
-            <a key={ck} href={stay22Hotels(`${cityName(ck)}, South Korea`)} target="_blank" rel="sponsored nofollow noopener noreferrer">
+            <a key={ck} href={stay22Hotels(`${cityName(ck)}, South Korea`, locale)} target="_blank" rel="sponsored nofollow noopener noreferrer">
               🏨 {fill(L.hotelsIn || "Hotels in {city}", { city: cityName(ck) })} · Stay22 ↗
             </a>
           ))}
-          <a href={klookSearch("Korea tours tickets passes")} target="_blank" rel="sponsored nofollow noopener">🎟️ {L.toursTickets || "Tours & tickets"} ↗</a>
+          <a href={klookSearch("Korea tours tickets passes", locale)} target="_blank" rel="sponsored nofollow noopener">🎟️ {L.toursTickets || "Tours & tickets"} ↗</a>
         </div>
         <p className="bookcta-disc">ⓘ {getMessages(locale).footer.affiliateLine}</p>
         <div className="itin-crosslinks">
