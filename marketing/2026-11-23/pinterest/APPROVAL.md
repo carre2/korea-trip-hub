@@ -44,3 +44,20 @@ UTM 공통: `utm_source=pinterest&utm_medium=pin&utm_campaign=ktriphub_pin_20261
 ## 예약 결과 (2026-11-23 · 사용자 승인 "Approve, schedule")
 - 10개 모두 Pinterest 자체 예약 완료. `kr.pinterest.com/korea_trip_hub/scheduled-pins/`에서 날짜·시간·보드 10건 확인(11/24~12/03 매일 21:00, 보드 Korea Travel Planning).
 - AI 수정 표시: 끔(실제 사이트 화면만 사용). 예약 한도 10개를 다 썼으므로, 12/04 이후 핀은 이 예약분이 발행되면서 자리가 날 때 승인받아 추가한다.
+
+## P14~P16 수정안 — 승인 요청 (2026-11-30, 사용자 "응, 고쳐줘")
+**아직 예약하지 않음. 승인받은 뒤 예약한다.** 이미지는 `png/p14_v2.png`~`p16_v2.png`, 제작 스크립트는 `make_pins3.mjs`. 기존 이미지는 그대로 남겨 둠.
+- 화면은 11/30에 새로 캡처한 사이트의 글자·이모지 부분만 씀. AI 배경·환율 숫자·광고·캐릭터가 없어 AI 표시는 필요 없음.
+- P15는 장마 시기("late June–July")가 보이는 여름 카드 대신 구체적인 시기가 없는 봄·가을 카드를 씀. 장마 시기는 facts.json에 없음.
+- P16 이미지 제목의 "you can edit"을 페이지 문구("a clear, day-by-day plan you can follow or adapt")에 맞춰 "to follow or adapt"로 바꿈.
+- 보드는 Korea Travel Planning, 시각은 매일 21:00, UTM은 공통 형식(utm_content=p14~p16).
+
+| 예약 | 핀 | 제목 | 링크 |
+|---|---|---|---|
+| 12/07 월 | P14 | Money in Korea: Cards, Cash and Where to Change Money | `/en/plan/money/` |
+| 12/08 화 | P15 | Korea Weather by Season: When to Go and What to Pack | `/en/plan/weather/` |
+| 12/09 수 | P16 | Ready-Made Korea Itineraries to Follow or Adapt | `/en/itinerary/` |
+
+- **P14** Cards work almost everywhere in Korea, but a little cash still helps at traditional markets and street-food stalls. See where to change money and why you don't need to tip. A free money guide on ktriphub.
+- **P15** Not sure when to visit Korea? Compare spring blossoms, the summer monsoon, autumn foliage and cold, dry winters, and see what to pack for each season. Blossom and foliage timing shifts every year, so check that year's forecast.
+- **P16** Day-by-day Korea plans for Seoul, Busan, Jeju and Gyeongju, plus a K-pop route for fans. Follow one or adapt it to your trip, or build your own with the free planner. Confirm opening hours and routes before you go.
