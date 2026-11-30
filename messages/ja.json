@@ -461,10 +461,11 @@
   },
   "consent": {
     "title": "プライバシーを大切にします",
-    "body": "同意いただいた場合のみ、アクセス測定用のCookie（Google Analytics）を使用します。基本機能は同意の有無に関わらずご利用いただけます。",
+    "body": "同意いただいた場合のみ、アクセス測定（Google Analytics）と広告表示（Google AdSense）にCookieを使用します。基本機能は同意の有無に関わらずご利用いただけます。",
     "accept": "同意する",
     "reject": "拒否",
-    "manage": "プライバシー・Cookie"
+    "manage": "プライバシー・Cookie",
+    "settings": "Cookie設定"
   },
   "articleTrust": {
     "by": "編集・監修",

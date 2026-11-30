@@ -9,6 +9,7 @@ import { SITE } from "../../lib/seo";
 import Header from "../../components/Header";
 import SiteFooter from "../../components/SiteFooter";
 import ConsentBanner from "../../components/ConsentBanner";
+import AdSenseLoader from "../../components/AdSenseLoader";
 import ExperienceProvider from "../../components/ExperienceProvider";
 import ArticleContents from "../../components/ArticleContents";
 import JourneyAnalytics from "../../components/JourneyAnalytics";
@@ -18,7 +19,7 @@ import festivalCopies from "../../data/festivals-ui.json";
 import kwaveCopies from "../../data/kwave-ui.json";
 import {GA_ID,ADS_ID} from '../../lib/analytics-config.mjs';
 
-// Google AdSense publisher (ktriphub.com). Loader below serves ads once approved.
+// Google AdSense publisher (ktriphub.com). Loaded only after the visitor accepts ad cookies.
 const ADSENSE_CLIENT = "ca-pub-2067934281598769";
 
 export function generateStaticParams() {
@@ -58,13 +59,7 @@ try{if(localStorage.getItem('kth_consent')==='granted')gtag('consent','update',{
 if(['ktriphub.com','www.ktriphub.com'].includes(location.hostname)){gtag('config','${GA_ID}');gtag('config','${ADS_ID}');}`}
         </Script>
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
-        {/* Auto ads placements and formats are controlled in the AdSense account. */}
-        <Script
-          id="adsense"
-          strategy="afterInteractive"
-          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
-          crossOrigin="anonymous"
-        />
+        <AdSenseLoader client={ADSENSE_CLIENT} />
       </ExperienceProvider>
       </body>
     </html>

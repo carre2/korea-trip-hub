@@ -1,27 +1,24 @@
 "use client";
 
-// Cookie-consent banner backed by Google Consent Mode v2. The layout sets every
-// consent signal to "denied" by default (before GA runs); this banner only lets the
-// visitor grant/deny analytics and remembers the choice. No third-party CMP script.
+// Cookie-consent banner. One choice covers analytics (Google Consent Mode v2, denied by
+// default in the layout) and advertising (AdSenseLoader loads nothing until granted).
+// The footer's cookie-settings button reopens it. No third-party CMP script.
 import { useEffect, useState } from "react";
-
-const KEY = "kth_consent";
+import { adsAllowed, hasAnswered, saveConsent } from "../lib/consent.mjs";
 
 export default function ConsentBanner({ t = {}, privacyHref = "/en/legal/privacy/" }) {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    try {
-      if (!localStorage.getItem(KEY)) setShow(true);
-    } catch {
-      setShow(true);
-    }
+    if (!hasAnswered()) setShow(true);
+    const open = () => setShow(true);
+    window.addEventListener("kth-consent-open", open);
+    return () => window.removeEventListener("kth-consent-open", open);
   }, []);
 
   function decide(granted) {
-    try {
-      localStorage.setItem(KEY, granted ? "granted" : "denied");
-    } catch {}
+    const adsWereOn = adsAllowed();
+    saveConsent(granted);
     if (typeof window !== "undefined" && typeof window.gtag === "function") {
       window.gtag("consent", "update", {
         analytics_storage: granted ? "granted" : "denied",
@@ -29,6 +26,8 @@ export default function ConsentBanner({ t = {}, privacyHref = "/en/legal/privacy
     }
     window.dispatchEvent(new Event('kth-consent-change'));
     setShow(false);
+    // A running ad script cannot be unloaded, so withdrawing consent needs a fresh page.
+    if (adsWereOn && !granted) window.location.reload();
   }
 
   if (!show) return null;
@@ -38,7 +37,7 @@ export default function ConsentBanner({ t = {}, privacyHref = "/en/legal/privacy
       <div className="wrap consent-in">
         <p className="consent-txt">
           <b>{t.title || "We value your privacy"}</b>{" "}
-          {t.body || "We use cookies to measure traffic only if you accept."}{" "}
+          {t.body || "Only if you accept, we use cookies to measure traffic (Google Analytics) and to show ads (Google AdSense)."}{" "}
           <a href={privacyHref}>{t.manage || "Privacy & Cookies"}</a>
         </p>
         <div className="consent-btns">
