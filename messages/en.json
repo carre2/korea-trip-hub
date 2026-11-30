@@ -541,5 +541,26 @@
     "continuePrep": "Continue preparing",
     "entryScope": "Your passport and travel conditions determine the rules. Check age, travel date, purpose and valid documents on the official sites.",
     "placeTitle": "{place}, {city}: travel guide"
+  },
+  "install": {
+    "button": "Create shortcut",
+    "title": "Create a shortcut to this site",
+    "close": "Close",
+    "pending": "Finish in the install window.",
+    "done": "Shortcut added. Open it from your home screen or app list.",
+    "already": "Already added it? Open it from your home screen or app list.",
+    "linkLabel": "Site link",
+    "copy": "Copy link",
+    "copied": "Link copied.",
+    "copyFail": "Couldn't copy it automatically. Copy the selected link yourself.",
+    "iphone": "Tap the Share button. If you don't see it, tap the page menu button next to the address, then tap “Share”.\nScroll down the list and tap “Add to Home Screen”.\nTurn on the option to open it as a web app, then tap “Add”.",
+    "ipad": "Tap the Share button and show more options.\nTap “Add to Home Screen”.\nTurn on the option to open it as a web app, then tap “Add”.",
+    "iosChrome": "To the right of the address bar, tap “Share”.\nTap “Add to Home Screen”.\nCheck the name, then tap “Add”.",
+    "macSafari": "You need macOS Sonoma or later.\nFrom the menu bar, choose File > Add to Dock.\nCheck the name, then click “Add”.",
+    "androidChrome": "To the right of the address bar, tap More (⋮).\nTap “Install and create shortcut”, then “Install”.\nFollow the on-screen instructions.",
+    "desktopChrome": "At the top right, select More (⋮).\nSelect “Cast, save, and share”, then “Install page as app...”.\nFollow the on-screen instructions.",
+    "desktopEdge": "At the top right, select Settings and more (…).\nSelect More tools > Apps > Install this site as an app.\nFollow the on-screen instructions.",
+    "inApp": "You're viewing this page inside another app, so a shortcut can't be created here.\nCopy the link below.\nOpen {browser}, paste the link into the address bar, then tap “Create shortcut”.",
+    "other": "This browser can't open the install window here.\nCopy the link below.\nOpen {browser}, paste the link into the address bar, then select “Create shortcut”."
   }
 }

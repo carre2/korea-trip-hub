@@ -13,6 +13,7 @@ import TripPlanner from "../../components/TripPlanner";
 import TripChecklist from "../../components/TripChecklist";
 import tchkUi from "../../data/tripchecklist-ui.json";
 import HeroSlider from "../../components/HeroSlider";
+import InstallShortcut from "../../components/InstallShortcut";
 import MyTripNudge from "../../components/MyTripNudge";
 import PlaceReportSearch from "../../components/PlaceReportSearch";
 import LandingTools from "../../components/LandingTools";
@@ -81,12 +82,16 @@ import PeekMascot from "../../components/PeekMascot";
 export function generateMetadata({ params }) {
   const locale = params?.locale || defaultLocale;
   const m = getMessages(locale);
-  return pageMeta({
-    locale,
-    path: "",
-    title: m.meta.homeTitle,
-    description: m.meta.homeDesc,
-  });
+  return {
+    ...pageMeta({
+      locale,
+      path: "",
+      title: m.meta.homeTitle,
+      description: m.meta.homeDesc,
+    }),
+    // Only the home page links the manifest: it alone holds back Chrome's automatic banner.
+    manifest: "/manifest.webmanifest",
+  };
 }
 
 export default function Home({ params }) {
@@ -124,7 +129,7 @@ export default function Home({ params }) {
   ];
   return <div className="journey-home landing-home">
     <JsonLd data={webSiteLd(locale, m.meta.homeTitle, m.meta.homeDesc)} />
-    <HeroSlider locale={locale} t={t} languageCount={locales.length} image={destImages.gyeongbokgung} imageLabel={destination('gyeongbokgung').name} />
+    <HeroSlider locale={locale} t={t} languageCount={locales.length} image={destImages.gyeongbokgung} imageLabel={destination('gyeongbokgung').name}><InstallShortcut locale={locale} t={m.install} /></HeroSlider>
     <MyTripNudge locale={locale} label={t.myTrip} />
     <PlaceReportSearch locale={locale} />
     <AdRails />
