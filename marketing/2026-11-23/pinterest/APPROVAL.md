@@ -45,8 +45,8 @@ UTM 공통: `utm_source=pinterest&utm_medium=pin&utm_campaign=ktriphub_pin_20261
 - 10개 모두 Pinterest 자체 예약 완료. `kr.pinterest.com/korea_trip_hub/scheduled-pins/`에서 날짜·시간·보드 10건 확인(11/24~12/03 매일 21:00, 보드 Korea Travel Planning).
 - AI 수정 표시: 끔(실제 사이트 화면만 사용). 예약 한도 10개를 다 썼으므로, 12/04 이후 핀은 이 예약분이 발행되면서 자리가 날 때 승인받아 추가한다.
 
-## P14~P16 수정안 — 승인 요청 (2026-11-30, 사용자 "응, 고쳐줘")
-**아직 예약하지 않음. 승인받은 뒤 예약한다.** 이미지는 `png/p14_v2.png`~`p16_v2.png`, 제작 스크립트는 `make_pins3.mjs`. 기존 이미지는 그대로 남겨 둠.
+## P14~P16 수정안 — 승인·예약 완료 (2026-11-30, 사용자 "응, 예약해")
+**아래 문구 그대로 12/07·12/08·12/09 21:00에 예약함.** 핀마다 날짜·제목·설명 전체·링크·보드·AI 표시 꺼짐을 확인했고, scheduled-pins에서 11/30~12/09 10개(하루 1개, 중복 없음)를 확인함. 이미지는 `png/p14_v2.png`~`p16_v2.png`, 제작 스크립트는 `make_pins3.mjs`. 기존 이미지는 그대로 남겨 둠.
 - 화면은 11/30에 새로 캡처한 사이트의 글자·이모지 부분만 씀. AI 배경·환율 숫자·광고·캐릭터가 없어 AI 표시는 필요 없음.
 - P15는 장마 시기("late June–July")가 보이는 여름 카드 대신 구체적인 시기가 없는 봄·가을 카드를 씀. 장마 시기는 facts.json에 없음.
 - P16 이미지 제목의 "you can edit"을 페이지 문구("a clear, day-by-day plan you can follow or adapt")에 맞춰 "to follow or adapt"로 바꿈.
