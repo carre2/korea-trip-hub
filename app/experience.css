@@ -333,6 +333,13 @@ nav.links a{font-weight:700;color:var(--text)}
 .stay-best,.concert .lk{white-space:normal;overflow-wrap:anywhere;max-width:100%}
 .kw,.rev-top .who .sub{flex-wrap:wrap}
 .grid>*,.fe-head>div,.kpop-card-body,.bookcta-txt{min-width:0}
+/* AdSense Auto ads can land inside these boxes. A flex/grid item's default min-width:auto
+   lets a full-width ad stretch the box past the phone screen; let our box shrink instead.
+   Never hide, clip or resize the ad itself. */
+.art-tldr>ul,.art-tldr>p,.vcg-hl>div,.vcg-verdict>div,.gv-check>div,.gv-pit>div,.gv-off-txt,
+.gv-doc-grid>*,.gv-check-grid>*,.gv-pit-grid>*,.gv-res-grid>*,.gv-off-grid>*,.vcg-zones>*{min-width:0}
+/* Phones: label above the text, so the summary is not squeezed into a 240px side column. */
+@media(max-width:599px){.art-tldr{flex-direction:column}}
 .card .cbody h3,.ns-t,.ns-s,.topic-spot{overflow-wrap:anywhere}
 @media(max-width:599px){.ns-grid{grid-template-columns:1fr}.subtabs{border-radius:16px;width:100%}.subtabs button{flex:1 1 140px}.journey-help .btn{max-width:100%}}
 /* Map provider tabs also need room for enlarged labels on narrow screens. */

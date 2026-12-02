@@ -4,6 +4,7 @@
 import { getMessages, locales, localeNames } from "../lib/i18n";
 import { legalSlugs, legalFor } from "../lib/legal";
 import ShareTools from './ShareTools';
+import CookieSettingsButton from './CookieSettingsButton';
 import shareLabels from '../data/share-ui.json';
 
 export default function SiteFooter({ locale }) {
@@ -36,6 +37,7 @@ export default function SiteFooter({ locale }) {
               {nav[s] || (L.pages[s] && L.pages[s].title) || s}
             </a>
           ))}
+          <CookieSettingsButton label={m.consent?.settings || "Cookie settings"} />
         </nav>
         <p className="sitefoot-family">
           <a href={`/${locale}/guides/`}>🍁 {m.guides?.title || "Korea travel guides"} →</a>

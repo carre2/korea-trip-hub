@@ -1012,7 +1012,8 @@
   .sitefoot-brand .mark{color:var(--primary)}
   .sitefoot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px}
   .sitefoot-links a{font-size:1.125rem;color:var(--muted);text-decoration:none}
-  .sitefoot-links a:hover{color:var(--primary);text-decoration:underline}
+  .sitefoot-cookie{font:inherit;font-size:1.125rem;color:var(--muted);background:none;border:0;padding:0;cursor:pointer}
+  .sitefoot-links a:hover,.sitefoot-cookie:hover{color:var(--primary);text-decoration:underline}
   .sitefoot-langs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;max-width:640px}
   .sitefoot-langs a{font-size:1rem;color:var(--faint);text-decoration:none}
   .sitefoot-langs a:hover{color:var(--primary);text-decoration:underline}

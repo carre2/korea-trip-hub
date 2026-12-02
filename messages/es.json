@@ -442,10 +442,11 @@
   },
   "consent": {
     "title": "Nos importa tu privacidad",
-    "body": "Usamos cookies para medir el tráfico (Google Analytics) solo si aceptas. Lo esencial funciona igualmente.",
+    "body": "Solo si aceptas, usamos cookies para medir el tráfico (Google Analytics) y mostrar anuncios (Google AdSense). Lo esencial funciona igualmente.",
     "accept": "Aceptar",
     "reject": "Rechazar",
-    "manage": "Privacidad y cookies"
+    "manage": "Privacidad y cookies",
+    "settings": "Configuración de cookies"
   },
   "articleTrust": {
     "by": "Redacción y verificación",
@@ -617,5 +618,26 @@
     "continuePrep": "Seguir preparando",
     "entryScope": "Las reglas dependen del pasaporte y las condiciones del viaje. Comprueba edad, fecha de entrada, motivo y documentos vigentes en los sitios oficiales.",
     "placeTitle": "Guía para visitar {place}, {city}"
+  },
+  "install": {
+    "button": "Crear acceso directo",
+    "title": "Crear un acceso directo a este sitio",
+    "close": "Cerrar",
+    "pending": "Termina en la ventana de instalación.",
+    "done": "Acceso directo añadido. Ábrelo desde la pantalla de inicio o la lista de aplicaciones.",
+    "already": "¿Ya lo has añadido? Ábrelo desde la pantalla de inicio o la lista de aplicaciones.",
+    "linkLabel": "Enlace del sitio",
+    "copy": "Copiar enlace",
+    "copied": "Enlace copiado.",
+    "copyFail": "No se ha podido copiar automáticamente. Copia el enlace seleccionado.",
+    "iphone": "Toca el botón Compartir. Si no lo ves, toca el botón del menú de la página junto a la dirección y, después, «Compartir».\nDesplázate hacia abajo en la lista y toca «Añadir a pantalla de inicio».\nActiva la opción para abrirlo como aplicación web y toca «Añadir».",
+    "ipad": "Toca el botón Compartir y muestra más opciones.\nToca «Añadir a pantalla de inicio».\nActiva la opción para abrirlo como aplicación web y toca «Añadir».",
+    "iosChrome": "Toca «Compartir» a la derecha de la barra de direcciones.\nToca «Añadir a pantalla de inicio».\nComprueba el nombre y toca «Añadir».",
+    "macSafari": "Necesitas macOS Sonoma o una versión posterior.\nEn el menú de archivo de la barra de menús, elige la opción para añadirlo al Dock (menú en inglés: File > Add to Dock).\nComprueba el nombre y añádelo.",
+    "androidChrome": "Toca Más (⋮) a la derecha de la barra de direcciones.\nToca «Instalar y crear acceso directo» y, después, «Instalar».\nSigue las instrucciones de la pantalla.",
+    "desktopChrome": "Selecciona Más (⋮) arriba a la derecha.\nSelecciona «Enviar, guardar y compartir» y, después, «Instalar página como aplicación...».\nSigue las instrucciones de la pantalla.",
+    "desktopEdge": "Selecciona el menú «…» arriba a la derecha.\nEn la sección de aplicaciones del menú de herramientas, instala este sitio como aplicación (menú en inglés: More tools > Apps > Install this site as an app).\nSigue las instrucciones de la pantalla.",
+    "inApp": "Estás viendo esta página dentro de otra aplicación, así que aquí no se puede crear un acceso directo.\nCopia el enlace de abajo.\nAbre {browser}, pega el enlace en la barra de direcciones y toca «Crear acceso directo».",
+    "other": "Este navegador no puede abrir aquí la ventana de instalación.\nCopia el enlace de abajo.\nAbre {browser}, pega el enlace en la barra de direcciones y pulsa «Crear acceso directo»."
   }
 }

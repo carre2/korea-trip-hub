@@ -366,10 +366,11 @@
   },
   "consent": {
     "title": "Nous respectons votre vie privée",
-    "body": "Nous utilisons des cookies pour mesurer l'audience (Google Analytics) uniquement si vous acceptez. Le site fonctionne dans les deux cas.",
+    "body": "Uniquement si vous acceptez, nous utilisons des cookies pour mesurer l'audience (Google Analytics) et afficher des annonces (Google AdSense). Le site fonctionne dans les deux cas.",
     "accept": "Accepter",
     "reject": "Refuser",
-    "manage": "Confidentialité & cookies"
+    "manage": "Confidentialité & cookies",
+    "settings": "Paramètres des cookies"
   },
   "articleTrust": {
     "by": "Par",
@@ -541,5 +542,26 @@
     "continuePrep": "Continuer les préparatifs",
     "entryScope": "Les règles dépendent du passeport et des conditions du voyage. Vérifiez âge, date d’entrée, motif et documents valides sur les sites officiels.",
     "placeTitle": "Visiter {place}, {city} : guide"
+  },
+  "install": {
+    "button": "Créer un raccourci",
+    "title": "Créer un raccourci vers ce site",
+    "close": "Fermer",
+    "pending": "Terminez dans la fenêtre d'installation.",
+    "done": "Raccourci ajouté. Ouvrez-le depuis l'écran d'accueil ou la liste des applis.",
+    "already": "Vous l'avez déjà ajouté ? Ouvrez-le depuis l'écran d'accueil ou la liste des applis.",
+    "linkLabel": "Lien du site",
+    "copy": "Copier le lien",
+    "copied": "Lien copié.",
+    "copyFail": "La copie automatique a échoué. Copiez vous-même le lien sélectionné.",
+    "iphone": "Touchez le bouton Partager. S'il n'apparaît pas, touchez le bouton du menu de la page à côté de l'adresse, puis « Partager ».\nFaites défiler la liste vers le bas et touchez « Ajouter à l'écran d'accueil ».\nActivez l'option permettant de l'ouvrir comme une app web, puis touchez « Ajouter ».",
+    "ipad": "Touchez le bouton Partager et affichez plus d'options.\nTouchez « Ajouter à l'écran d'accueil ».\nActivez l'option permettant de l'ouvrir comme une app web, puis touchez « Ajouter ».",
+    "iosChrome": "À droite de la barre d'adresse, appuyez sur « Partager ».\nAppuyez sur « Ajouter à l'écran d'accueil ».\nVérifiez le nom, puis appuyez sur « Ajouter ».",
+    "macSafari": "macOS Sonoma ou une version ultérieure est nécessaire.\nDans le menu de fichier de la barre des menus, choisissez l'option d'ajout au Dock (menu en anglais : File > Add to Dock).\nVérifiez le nom, puis ajoutez le raccourci.",
+    "androidChrome": "À droite de la barre d'adresse, appuyez sur Plus (⋮).\nAppuyez sur « Installer et créer un raccourci », puis sur « Installer ».\nSuivez les instructions à l'écran.",
+    "desktopChrome": "En haut à droite, sélectionnez Plus (⋮).\nSélectionnez « Caster, enregistrer et partager », puis « Installer la page en tant qu'appli ».\nSuivez les instructions à l'écran.",
+    "desktopEdge": "En haut à droite, sélectionnez le menu « … ».\nDans la section des applications du menu des outils, installez ce site comme application (menu en anglais : More tools > Apps > Install this site as an app).\nSuivez les instructions à l'écran.",
+    "inApp": "Vous consultez cette page dans une autre application. Il n'est pas possible d'y créer un raccourci.\nCopiez le lien ci-dessous.\nOuvrez {browser}, collez le lien dans la barre d'adresse, puis appuyez sur « Créer un raccourci ».",
+    "other": "Ce navigateur ne peut pas ouvrir ici la fenêtre d'installation.\nCopiez le lien ci-dessous.\nOuvrez {browser}, collez le lien dans la barre d'adresse, puis cliquez sur « Créer un raccourci »."
   }
 }
