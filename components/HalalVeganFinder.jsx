@@ -24,6 +24,19 @@ const HAPPYCOW_CITY = {
   jeju: "https://www.happycow.net/best-vegan-restaurants/jeju-south-korea",
 };
 
+// Representative cuisine-type thumbnails (NOT photos of the specific venues — we
+// can't source/verify those). Keyed by the cuisine label so venues of the same
+// cuisine share one image; the alt text names the cuisine, not the restaurant.
+const CUISINE_IMG = {
+  cuisineHalalKorean: "/img/food/samgyetang.jpg",
+  cuisineTurkish: "/img/food/cuisine-turkish.jpg",
+  cuisineIndianPak: "/img/food/cuisine-indian.jpg",
+  cuisineTemple: "/img/food/halal-veg.jpg",
+  cuisineKoreanVegan: "/img/food/cuisine-vegan.jpg",
+  cuisineVeganCafe: "/img/food/cuisine-vegan.jpg",
+  cuisineVeganChain: "/img/food/cuisine-vegan.jpg",
+};
+
 const maps = (q, hl) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}&hl=${hl}`;
 
@@ -51,16 +64,22 @@ export default function HalalVeganFinder({ m, locale = "en" }) {
 
       <h4 className="diet-sub">{t.picks}</h4>
       <div className="diet-venues">
-        {venues.map((v) => (
-          <a key={v.name} className="diet-venue" href={maps(`${v.name} ${v.area}`, hl)} target="_blank" rel="noopener noreferrer">
-            <span className="diet-venue-main">
-              <span className="diet-venue-name">{v.name}</span>
-              <span className="diet-venue-cuisine">{t[v.cuisine]}</span>
-            </span>
-            <span className="diet-venue-area">📍 {v.area}</span>
-            <span className="diet-venue-map">{t.viewMap} ↗</span>
-          </a>
-        ))}
+        {venues.map((v) => {
+          const img = CUISINE_IMG[v.cuisine];
+          return (
+            <a key={v.name} className="diet-venue" href={maps(`${v.name} ${v.area}`, hl)} target="_blank" rel="noopener noreferrer">
+              {img && <img className="diet-venue-thumb" src={img} alt={t[v.cuisine]} loading="lazy" />}
+              <span className="diet-venue-body">
+                <span className="diet-venue-main">
+                  <span className="diet-venue-name">{v.name}</span>
+                  <span className="diet-venue-cuisine">{t[v.cuisine]}</span>
+                </span>
+                <span className="diet-venue-area">📍 {v.area}</span>
+                <span className="diet-venue-map">{t.viewMap} ↗</span>
+              </span>
+            </a>
+          );
+        })}
       </div>
 
       <h4 className="diet-sub">{t.findMore}</h4>

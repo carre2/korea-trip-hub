@@ -190,3 +190,9 @@ All photographic images are sourced from free/openly-licensed collections and at
 - tteok-galbi.jpg — Photo: ArgentumFerrum / Wikimedia Commons · CC0 — https://commons.wikimedia.org/wiki/File:Tteok-galbi.jpg
 - hwangnam-ppang.jpg — Photo: 아침꿀물 / Wikimedia Commons · CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Korean_food-Gyeongju_bread-2009-01.jpg
 - heuk-dwaeji.jpg — Photo: moso / Wikimedia Commons · CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Korean_Barbecue-Samgyeopsal-01.jpg
+
+## Halal/vegan finder cuisine thumbnails 2026-12 (CC0, no attribution required)
+
+- cuisine-turkish.jpg — Photo: GALAXY 2018 A7 / Wikimedia Commons · CC0 — https://commons.wikimedia.org/wiki/File:Kebab_20210723_111422.jpg
+- cuisine-indian.jpg — Photo: Miansari66 / Wikimedia Commons · CC0 — https://commons.wikimedia.org/wiki/File:Achari_Biryani.JPG
+- cuisine-vegan.jpg — Photo: Andy Li / Wikimedia Commons · CC0 — https://commons.wikimedia.org/wiki/File:Tasty_Buddha_Bowl_with_Falafel_-_Dyke_Road_Park_Cafe_2025-05-09.jpg
