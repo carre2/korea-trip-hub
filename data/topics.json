@@ -10,6 +10,8 @@
     "idol-makeup",
     "k-beauty-shopping",
     "plastic-surgery-safety",
+    "halal-food-korea",
+    "vegan-food-korea",
     "korea-from-india",
     "korea-from-philippines",
     "korea-from-singapore",
@@ -20,6 +22,121 @@
     "korea-from-indonesia"
   ],
   "items": {
+    "halal-food-korea": {
+      "actionCard": {
+        "icon": "🕌",
+        "title": "Find and verify halal food before you go",
+        "intro": "Korea's halal scene is small and changes often, so check a venue's current status before you travel.",
+        "buttons": [
+          {"icon":"🔎","label":"Official Muslim-friendly guide (KTO)","sub":"Korea Tourism Organization's halal restaurant list, prayer-room info and free e-book.","url":"https://english.visitkorea.or.kr/svc/thingsToDo/subMuslimFriendly.do"},
+          {"icon":"✅","label":"Korea Muslim Federation (KMF)","sub":"The main halal certification authority in Korea.","url":"https://www.koreaislam.org/en/mainpage/"}
+        ],
+        "note": "⚠️ A halal sticker alone is not proof — look for a named certifier and a certificate number, and because listed venues are not re-audited, ==confirm current certification before you eat==."
+      },
+      "icon": "🕌",
+      "color": "#0FA08C",
+      "h1": "Halal Food in Korea: Restaurants, Groceries & Prayer — A Muslim Traveler's Guide",
+      "metaTitle": "Halal Food in Korea: Restaurants, Shops & Prayer Guide — Korea Trip Hub",
+      "metaDesc": "Where to eat halal in Korea, how to read the halal tiers, where to buy halal groceries and meat, and where to pray — a practical guide for Muslim travelers.",
+      "kicker": "Food guide",
+      "readingTime": "7 min read",
+      "reviewed": "2026-12-04",
+      "answer": "Halal food in South Korea is concentrated in Seoul, above all along the Itaewon 'Muslim Street' beside Seoul Central Masjid, with smaller clusters in Busan and very limited options on Jeju. The Korea Tourism Organization sorts venues into four tiers — Halal Certified, Self-certified, Muslim Friendly and Pork-free — and only about a dozen-plus restaurants nationwide hold full Korea Muslim Federation (KMF) certification, so always confirm a venue's current status before you go.",
+      "tldr": [
+        "Seoul's Itaewon 'Muslim Street' by Seoul Central Masjid has the densest cluster of halal restaurants, grocers and butchers; Busan and Jeju have far fewer.",
+        "Learn the four KTO tiers — Halal Certified, Self-certified, Muslim Friendly, Pork-free — because 'halal' on a sign can mean very different things.",
+        "Certification is not re-audited and some listed places close, so verify each restaurant, shop and prayer room's current status before you rely on it."
+      ],
+      "sections": [
+        {"h2":"The four halal tiers you will see in Korea","body":[
+          "The Korea Tourism Organization classifies Muslim-friendly dining into four levels, and you will see these labels on official lists and sometimes on the door. Halal Certified means an accredited body such as the Korea Muslim Federation (KMF) has certified the restaurant. Self-certified means the Muslim owner states all the food is halal, without third-party certification. Muslim Friendly means some halal dishes are offered but alcohol may also be served. Pork-free means the kitchen simply avoids pork, is not halal, and may serve alcohol.",
+          "Korea has no government halal authority, so certification comes from private bodies — chiefly KMF, which is recognized internationally. A halal sticker or Arabic sign alone is not proof: look for a named certifier and a certificate number, and because listings are not re-audited, treat every certification claim as something to re-check before you eat."
+        ]},
+        {"h2":"Where to eat: Itaewon, and beyond","body":[
+          "The heart of halal dining is the Itaewon 'Muslim Street' (around Usadan-ro, Yongsan-gu) on the slope up to Seoul Central Masjid, reachable from Itaewon Station on Line 6. Here you will find the country's best-known halal and Muslim-friendly kitchens — halal Korean barbecue, Turkish, Middle Eastern and Indian or Pakistani food. Names that recur across reputable guides include EID (halal Korean food), the Kervan group (Turkish, with a branch at COEX in Gangnam) and several long-running Turkish, Middle Eastern and Indian-Pakistani restaurants near the mosque.",
+          "Outside Seoul the scene thins quickly. Busan has Muslim-friendly options around Haeundae, Seomyeon and Nampo-dong and a mosque (Masjid Al-Fatah); note that some Indian or Nepali restaurants there serve alcohol, so they are not a strictly halal environment. Jeju has only a handful of halal-serving restaurants. Because individual venues open, close and change certification often, confirm any specific restaurant on the official KTO list or by contacting it directly before you build your day around it."
+        ]},
+        {"h2":"Where to buy halal groceries and meat","body":[
+          "If you want to self-cater, the same Itaewon streets by the mosque hold halal butchers and international grocers stocking meat, spices, rice, lentils and ingredients that ordinary Korean supermarkets do not carry; a large, long-established international mart in Itaewon is the most frequently recommended one-stop shop and also runs an online store. Ansan's multicultural district (Wongok-dong, about 30 to 40 minutes from Seoul on Line 4) is another dense cluster of South, Southeast and Central Asian groceries and halal meat shops around its mosque.",
+          "Several Korean online shops sell halal meat and groceries with nationwide delivery, and large platforms such as Coupang carry some halal-labeled products — but many Korean sites require a domestic payment method, so check before you rely on delivery. Do not count on a halal aisle in mainstream supermarkets such as E-Mart, Lotte Mart or Homeplus: some Korean makers produce halal-certified goods mainly for export, so a product being halal 'for export' does not mean the version on a Korean shelf is certified. Read every package."
+        ]},
+        {"h2":"Where to pray","body":[
+          "Seoul Central Masjid in Hannam-dong and Itaewon is the main and largest mosque in Seoul and the natural base for the surrounding halal district; non-Muslims are welcome outside prayer times. Prayer rooms also exist at COEX Mall in Gangnam, and Incheon International Airport has multi-faith prayer rooms in both terminals — though exact locations and facilities, including wudu, change, so check the airport's current directory. Busan has Masjid Al-Fatah, and on Jeju you can ask a venue for a prayer room using the word 'gido-sil (기도실)'.",
+          "Friday (Jumu'ah) prayer at Seoul Central Masjid is commonly cited around 1:00 PM, but the time shifts with the seasons, so verify it with the mosque before you go."
+        ]},
+        {"h2":"Reading labels and hidden ingredients","body":[
+          "Korean cooking hides pork and alcohol in places you might not expect. On ingredient lists watch for 돼지고기 (pork), 술 (alcohol), 돈지 (lard) and 젤라틴 (gelatin, often pork-derived unless stated). Many Korean sauces and marinades contain mirin or cooking wine, many soups and stews use pork- or anchovy-based stock, and kimchi and side dishes often include fish sauce or salted seafood.",
+          "Note too that Korean fried chicken is generally not halal even when it contains no pork, because the birds are not slaughtered by the halal method. Convenience stores are a fallback, not a reliable halal source — many snacks contain pork gelatin or alcohol-derived flavorings — so read labels, and when in doubt choose a certified restaurant or a clearly labeled product."
+        ]}
+      ],
+      "faq": [
+        {"q":"Is it easy to find halal food in Korea?","a":"It is easiest in Seoul, especially the Itaewon 'Muslim Street' beside Seoul Central Masjid, which has the densest cluster of halal and Muslim-friendly restaurants and shops. Elsewhere, including Busan and Jeju, options are limited, so plan ahead and confirm venues before you go."},
+        {"q":"What do Korea's halal restaurant tiers mean?","a":"The Korea Tourism Organization uses four tiers: Halal Certified (certified by a body such as KMF), Self-certified (the Muslim owner vouches all food is halal), Muslim Friendly (some halal dishes, alcohol may be sold) and Pork-free (no pork, not halal, alcohol may be sold). Check which tier a venue falls under rather than trusting the word halal alone."},
+        {"q":"Where can I buy halal meat and groceries in Korea?","a":"The Itaewon streets around Seoul Central Masjid have halal butchers and international grocers, and Ansan's multicultural district is another hub. Some Korean online shops deliver halal food nationwide, though many require a domestic payment method. Do not expect a halal aisle in mainstream supermarkets."},
+        {"q":"Are Korean kimchi and fried chicken halal?","a":"Usually not. Most kimchi contains fish sauce or salted shrimp, and Korean fried chicken is generally not halal even when pork-free, because the chicken is not slaughtered by the halal method. Look for certified halal versions or ask the restaurant."},
+        {"q":"Where can I pray in Seoul?","a":"Seoul Central Masjid in Itaewon is the main mosque and the base of the halal district. There are also prayer rooms at COEX Mall in Gangnam and multi-faith prayer rooms at Incheon Airport; check current locations before you rely on them."}
+      ],
+      "official": [
+        {"name":"VisitKorea — Muslim-friendly travel (KTO)","url":"https://english.visitkorea.or.kr/svc/thingsToDo/subMuslimFriendly.do"},
+        {"name":"Korea Muslim Federation (KMF)","url":"https://www.koreaislam.org/en/mainpage/"}
+      ]
+    },
+    "vegan-food-korea": {
+      "actionCard": {
+        "icon": "🌱",
+        "title": "Find vegan food near you",
+        "intro": "Use a live directory and the official guide, because menus and openings change fast.",
+        "buttons": [
+          {"icon":"🐮","label":"HappyCow — Seoul","sub":"The main crowd-sourced directory of vegan and veg-friendly spots.","url":"https://www.happycow.net/asia/south_korea/seoul/"},
+          {"icon":"🔎","label":"Vegetarian dining in Korea (KTO)","sub":"The Korea Tourism Organization's official ordering tips and hidden-ingredient guide.","url":"https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140732"}
+        ],
+        "note": "⚠️ Saying only 'I am vegetarian' is often not enough — state ==no meat, no seafood or fish stock, and no egg==, ideally on a written card."
+      },
+      "icon": "🌱",
+      "color": "#4CA95A",
+      "h1": "Vegan Food in Korea: Restaurants, Temple Cuisine & Hidden Ingredients",
+      "metaTitle": "Vegan Food in Korea: Restaurants & Temple Food Guide — Korea Trip Hub",
+      "metaDesc": "Where to eat vegan in Korea, how to experience Buddhist temple cuisine, the hidden animal ingredients to avoid, and ordering tips for plant-based travelers.",
+      "kicker": "Food guide",
+      "readingTime": "7 min read",
+      "reviewed": "2026-12-04",
+      "answer": "Vegan dining in South Korea is growing quickly and is easiest in Seoul — in Insadong for Buddhist temple cuisine and in Itaewon and Hongdae for Western-style vegan cafes, with a smaller scene in Busan and on Jeju. The catch is that most traditional Korean dishes hide animal ingredients such as anchovy or fish stock, fermented-seafood kimchi and egg, so plant-based travelers should order actively and lean on tools like HappyCow and the Korea Tourism Organization's vegetarian guide.",
+      "tldr": [
+        "Seoul is the easiest place to eat vegan: Insadong for Buddhist temple food, and Itaewon and Hongdae for Western-style vegan cafes.",
+        "Korean temple cuisine (사찰음식) is a refined, largely vegan option, but it can include dairy, so verify before assuming a dish is fully vegan.",
+        "Most traditional dishes hide fish stock, seafood in kimchi or egg, so say you want no meat, no seafood and no egg, and check each place on a live directory."
+      ],
+      "sections": [
+        {"h2":"Where to eat vegan in Korea","body":[
+          "Seoul holds roughly half of Korea's vegan-friendly listings, so it is by far the easiest base. Insadong and the neighboring Jongno and Bukchon area are the historic hub for Buddhist temple cuisine and long-running Korean vegan restaurants, while Itaewon, Hannam-dong and Hongdae or Yeonnam-dong have the Western-style vegan cafes, bakeries and burger spots. Gangnam and COEX add plant-forward options in the south.",
+          "Established names that recur across reputable guides include Balwoo Gongyang and Sanchon (temple-style fine dining in Insadong), Osegyehyang and A Flower Blossom on the Rice (Korean vegan in Insadong), Plant Cafe & Kitchen (Western vegan in Itaewon and Hongdae) and the Loving Hut chain; Busan's best-known fully vegan spot is ARP. Michelin's guide also lists several vegan and vegetarian restaurants in Korea. Because ratings, hours and openings change often — and some well-known places have closed or moved — check any specific restaurant on a live directory such as HappyCow before you go."
+        ]},
+        {"h2":"Korean temple food (사찰음식)","body":[
+          "Korean Buddhist temple cuisine is one of the world's great plant-based traditions. It uses no meat and no fish, and it also excludes the five pungent vegetables (오신채) — garlic, green onion, chives and their relatives — which are thought to over-stimulate the body and distract from meditation. It is largely vegan, but some dishes can include dairy, so a strict vegan should still confirm before assuming a temple-food dish is fully plant-based. In 2025 Korean temple cuisine was designated a National Intangible Cultural Heritage.",
+          "You can experience it as a meal without staying overnight at temple-cuisine restaurants such as Balwoo Gongyang and Sanchon in Insadong, take a public temple-food cooking class at the Korean Temple Food Center near Anguk Station, or join a Templestay program where you share barugongyang — the formal four-bowl monastic meal eaten in silence, where you finish all your food and wash your own bowls."
+        ]},
+        {"h2":"Hidden animal ingredients to watch for","body":[
+          "The biggest traps are invisible. Most Korean soups, stews and the sauce on tteokbokki start from anchovy or fish stock (멸치육수), so even a vegetable-looking dish often is not vegan — ask for vegetable broth (채소육수). Kimchi is usually not vegan either, because it commonly contains salted shrimp or anchovy and fish sauce; temple-style and some labeled vegan kimchi are the exceptions.",
+          "Egg appears as a topping or in batter on bibimbap, gimbap and many pancakes (jeon); bibimbap can also come with beef or beef-stock rice; and vegetable gimbap may still include ham or imitation crab. Treat these as defaults to ask about rather than assume away."
+        ]},
+        {"h2":"Ordering tips and convenience stores","body":[
+          "Saying only that you are vegetarian is often not enough in Korea. State explicitly that you eat no meat, no seafood or fish stock, and no egg — a short written card in Korean listing what you avoid works far better than a single word. Useful spoken phrases include 'chaesik juseyo (채식 주세요, please give me vegetarian food)' and 'gogi an meogeoyo (고기 안 먹어요, I do not eat meat)', but always add the seafood-and-egg detail.",
+          "Convenience stores are improving: CU has the largest plant-based ready-meal range and GS25 sells a Vegigarden vegan line, including vegan-certified tteokbokki. Menus rotate quickly and labeling has been inconsistent, so look for Korea's vegan certification logo and read the label before you buy."
+        ]}
+      ],
+      "faq": [
+        {"q":"Is it easy to be vegan in Korea?","a":"It is increasingly easy in Seoul, which holds about half of the country's vegan-friendly listings, with clusters in Insadong, Itaewon and Hongdae. The challenge is traditional dishes, which often hide fish stock, seafood in kimchi or egg, so you need to order actively and check places on a live directory like HappyCow."},
+        {"q":"Is Korean temple food vegan?","a":"It is largely vegan — no meat, no fish and none of the five pungent vegetables like garlic and onion — but it can include dairy, so a strict vegan should confirm the specific dish. You can try it at temple-cuisine restaurants such as Balwoo Gongyang and Sanchon, a class at the Korean Temple Food Center, or a Templestay."},
+        {"q":"Is Korean kimchi vegan?","a":"Usually not. Most kimchi contains salted shrimp or anchovy and fish sauce. Temple-style kimchi and some store brands labeled vegan are the exceptions, so check the label or ask."},
+        {"q":"What animal ingredients hide in Korean food?","a":"The common ones are anchovy or fish stock in soups, stews and tteokbokki sauce; salted shrimp or fish sauce in kimchi; egg as a topping or in batter; and beef or beef stock in bibimbap. Ask for vegetable broth and state that you avoid meat, seafood and egg."},
+        {"q":"How do I say I am vegan in Korean?","a":"Use 'chaesik juseyo (채식 주세요)' for please give me vegetarian food and 'gogi an meogeoyo (고기 안 먹어요)' for I do not eat meat, but add that you avoid seafood, fish stock and egg — ideally on a written card, since the word vegetarian alone is often understood loosely."}
+      ],
+      "official": [
+        {"name":"HappyCow — vegan & veg-friendly in Seoul","url":"https://www.happycow.net/asia/south_korea/seoul/"},
+        {"name":"VisitKorea — vegetarian dining guide (KTO)","url":"https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140732"},
+        {"name":"Templestay — official (temple food & stays)","url":"https://eng.templestay.com"}
+      ]
+    },
     "plastic-surgery-safety": {"actionCard":{"icon":"🛡️","title":"Before you book: verify and stay safe","intro":"Thinking about a clinic? Do these two checks first — it is the single best way to protect yourself.","buttons":[{"icon":"✅","label":"Check a clinic is registered","sub":"Official Medical Korea (KHIDI) list of hospitals registered to treat foreign patients.","url":"https://www.medicalkorea.or.kr"},{"icon":"🆘","label":"Get help with a dispute","sub":"K-MEDI offers counselling and mediation for foreign patients (English).","url":"https://www.k-medi.or.kr/eng/index.do"}],"note":"⚠️ Korean law bans clinics from luring patients with discounts or commissions — treat ==‘today-only’ price deals and paid reviews== as a red flag, not a bargain."},"icon":"🏥","color":"#4F86C6","h1":"Plastic Surgery & Skin Clinics in Korea: A Safety Guide for Visitors","metaTitle":"Plastic Surgery in Korea for Foreigners: Safety Guide — Korea Trip Hub","metaDesc":"Plastic surgery or a skin clinic in Korea? Use only clinics registered for foreign patients, confirm the plan and consent, know the law, and where to get help.","kicker":"K-beauty guide","readingTime":"6 min read","answer":"To stay safe with plastic surgery or a skin clinic in Korea, use only a clinic that is officially registered to treat foreign patients — you can verify this yourself on the government's Medical Korea portal — and get a written treatment plan, full quote and consent in a language you understand before you agree to anything. Korean law bans clinics from soliciting patients with discounts or commissions, so be wary of aggressive price marketing and paid reviews. If a dispute arises, the Korea Medical Dispute Mediation and Arbitration Agency (K-MEDI) can help, including foreign patients.","tldr":["Use only clinics registered to treat foreign patients, and verify the registration yourself on the official Medical Korea portal.","Get a written plan, a full itemised quote and consent in a language you understand before you agree or pay.","Korean law bans discount-based patient soliciting, so treat aggressive price deals and paid reviews with caution."],"sections":[{"h2":"Use a clinic registered for foreign patients","body":["In Korea, only medical institutions registered with the government to attract foreign patients may legally treat international patients. A registered clinic holds a Ministry of Health and Welfare certificate, and you can look it up yourself on the official Medical Korea portal run by KHIDI rather than trusting the clinic's own marketing. If a place cannot show its registration, walk away.","Registered clinics are also more likely to provide proper interpretation, documented consent and aftercare. Ask who your interpreter is and whether they are medically trained, and get the clinic's full name and licence details in writing so you can verify them."]},{"h2":"Before you commit: consultation, consent and the real price","body":["Have a proper consultation — ideally more than one — and get a written treatment plan, a full itemised quote and a consent form in a language you understand. Be sure you know exactly what is and isn't included, such as anaesthesia, aftercare, revisions and complications, and never sign or pay under time pressure or a 'today only' deal.","Keep copies of everything: your plan, quotes, consent forms, receipts and the surgeon's name. Build recovery time into your trip, and confirm who handles follow-up and complications after you fly home."]},{"h2":"Red flags, the law, and getting help","body":["Korean law bans clinics from luring patients with discounts, cashback or broker commissions, and restricts before-and-after photos and medical ads aimed at visitors. So be sceptical of aggressive price marketing, influencer testimonials, pushy brokers and reviews that look paid — regulators have acted against clinics over manipulated reviews. A trustworthy clinic sells its qualifications, not a bargain.","If something goes wrong or you have a dispute, the Korea Medical Dispute Mediation and Arbitration Agency (K-MEDI) offers counselling, mediation and arbitration, including for foreign patients. Contact them early and keep all of your records."]}],"faq":[{"q":"How do I check a Korean clinic is legitimate for foreign patients?","a":"Look it up on the official Medical Korea portal run by KHIDI, which lists hospitals registered to treat foreign patients, and ask the clinic to show its government registration certificate. Only registered institutions may legally treat international patients, so do not rely on the clinic's own marketing."},{"q":"Are plastic surgery discounts for tourists in Korea legal?","a":"Korean law bans clinics from soliciting patients with discounts, cashback or broker commissions, and limits medical advertising and before-and-after images aimed at visitors. Treat aggressive price deals, paid reviews and pushy brokers with caution, and choose a clinic on its qualifications rather than a bargain."}],"official":[{"name":"Medical Korea (KHIDI) — registered hospitals","url":"https://www.medicalkorea.or.kr"},{"name":"K-MEDI — medical dispute help (English)","url":"https://www.k-medi.or.kr/eng/index.do"}]},
     "korea-from-taiwan": {
       "icon": "✈️",
