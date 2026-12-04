@@ -5,6 +5,7 @@ import JsonLd from "../../../components/JsonLd";
 import BookCTA from "../../../components/BookCTA";
 import NearbyEats from "../../../components/NearbyEats";
 import FindTopEats from "../../../components/FindTopEats";
+import HalalVeganFinder from "../../../components/HalalVeganFinder";
 import { klookSearch } from "../../../lib/booking";
 import food from "../../../data/food.json";
 import foodImages from "../../../data/food-images.json";
@@ -85,6 +86,7 @@ export default function Food({ params }) {
   const locale = params?.locale || defaultLocale;
   const m = getMessages(locale);
   const t = m.food;
+  const diet = m.findDiet || {};
   const ov = foodI18n[locale] || {};
   const eat = merge(food.eat, ov.eat);
   const make = merge(food.make, ov.make);
@@ -109,7 +111,16 @@ export default function Food({ params }) {
           <a className="btn ghost" href={`/${locale}/#planner`}>✨ {m.hero.build}</a>
         </div>
 
+        {diet.jumpHalal && (
+          <div className="diet-jump">
+            <a href="#diet-halal">{diet.jumpHalal}</a>
+            <a className="alt" href="#diet-vegan">{diet.jumpVegan}</a>
+          </div>
+        )}
+
         <FindTopEats m={m} locale={locale} />
+
+        <HalalVeganFinder m={m} locale={locale} />
 
         <h3 style={{ fontSize: 18, fontWeight: 800, margin: "8px 0 14px" }}>🍜 {t.eat}</h3>
         <div className="grid g4">
@@ -152,7 +163,7 @@ export default function Food({ params }) {
         <details className="photo-credits">
           <summary>📷 {t.photoCredits || "Photo credits"}</summary>
           <ul>
-            {[...eat, ...make].filter((i) => foodImages[i.key]).map((i) => (
+            {[...eat, ...make, ...regional].filter((i) => foodImages[i.key]).map((i) => (
               <li key={i.key}>
                 {i.n} — <a href={foodImages[i.key].creditUrl} target="_blank" rel="noopener noreferrer">{foodImages[i.key].credit}</a>
               </li>

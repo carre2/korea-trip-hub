@@ -1,0 +1,15 @@
+{
+  "_README": "Fact-safe halal & vegan dining helper for the food page. We list only well-known, long-running venues and link each to a LIVE Google Maps search (name + area) so hours/address/status stay self-correcting — we store no ratings, phone numbers or opening hours (those change and have no stable public source). Region 'find more' links go to live directories (Google Maps for halal; HappyCow for vegan) and the official VisitKorea Muslim-friendly guide. Always framed with 'confirm on-site'. Rendered by components/HalalVeganFinder.jsx; UI strings live in messages/<locale>.json -> findDiet.",
+  "halal": [
+    { "name": "EID", "area": "Itaewon, Seoul", "cuisine": "cuisineHalalKorean" },
+    { "name": "Kervan", "area": "Itaewon, Seoul", "cuisine": "cuisineTurkish" },
+    { "name": "Murree", "area": "Itaewon, Seoul", "cuisine": "cuisineIndianPak" }
+  ],
+  "vegan": [
+    { "name": "Balwoo Gongyang", "area": "Insadong, Seoul", "cuisine": "cuisineTemple" },
+    { "name": "Sanchon", "area": "Insadong, Seoul", "cuisine": "cuisineTemple" },
+    { "name": "Osegyehyang", "area": "Insadong, Seoul", "cuisine": "cuisineKoreanVegan" },
+    { "name": "Plant Cafe & Kitchen", "area": "Itaewon, Seoul", "cuisine": "cuisineVeganCafe" },
+    { "name": "Loving Hut", "area": "Multiple branches, Korea", "cuisine": "cuisineVeganChain" }
+  ]
+}

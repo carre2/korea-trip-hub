@@ -384,3 +384,34 @@ nav.links a{font-weight:700;color:var(--text)}
   header .brand{font-size:0;gap:0}
   header .brand .mark{font-size:1.125rem}
 }
+
+/* --- Food page: halal & vegan dining finder + quick-access bar --- */
+.diet-jump{display:flex;flex-wrap:wrap;gap:10px;margin:2px 0 22px}
+.diet-jump a{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:var(--on-primary);background:var(--primary);border:1px solid var(--primary);border-radius:999px;padding:10px 18px;text-decoration:none;min-height:44px;transition:opacity .12s ease}
+.diet-jump a:hover{opacity:.9}
+.diet-jump a.alt{color:var(--primary);background:var(--surface)}
+.diet-finder{margin:6px 0 30px}
+.diet-finder-head{margin-bottom:14px}
+.diet-finder-title{font-family:var(--serif);font-size:20px;margin:0 0 6px;color:var(--text)}
+.diet-finder-intro{color:var(--muted);font-size:14px;line-height:1.6;margin:0;max-width:72ch}
+.diet-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px}
+.diet-block{padding:20px;background:var(--primary-soft);border:1px solid var(--border);border-radius:var(--r-lg,16px);scroll-margin-top:86px}
+.diet-block-title{font-family:var(--serif);font-size:18px;margin:0 0 8px;color:var(--text);display:flex;align-items:center;gap:8px}
+.diet-note{color:var(--muted);font-size:13px;line-height:1.6;margin:0}
+.diet-sub{font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--faint);margin:16px 0 8px}
+.diet-venues{display:flex;flex-direction:column;gap:8px}
+.diet-venue{display:flex;flex-direction:column;gap:3px;padding:12px 14px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-sm,10px);text-decoration:none;box-shadow:var(--shadow);transition:transform .12s ease,border-color .12s ease,box-shadow .12s ease}
+.diet-venue:hover{transform:translateY(-2px);border-color:var(--primary);box-shadow:var(--shadow-lg)}
+.diet-venue-main{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.diet-venue-name{font-weight:700;color:var(--text);font-size:15px}
+.diet-venue-cuisine{font-size:11px;font-weight:700;color:var(--primary);background:var(--primary-soft);border:1px solid var(--border);padding:2px 9px;border-radius:999px;white-space:nowrap}
+.diet-venue-area{font-size:12.5px;color:var(--muted)}
+.diet-venue-map{font-size:12px;font-weight:700;color:var(--primary);margin-top:2px}
+.diet-chips{display:flex;flex-wrap:wrap;gap:8px}
+.diet-chip{font-size:13px;font-weight:600;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:7px 14px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center;transition:border-color .12s ease,color .12s ease}
+.diet-chip:hover{border-color:var(--primary);color:var(--primary)}
+.diet-actions{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:16px;padding-top:14px;border-top:1px solid var(--border)}
+.diet-dir{font-weight:700;color:var(--primary);text-decoration:none;font-size:14px}
+.diet-guide{font-weight:600;color:var(--text);text-decoration:none;font-size:14px}
+.diet-dir:hover,.diet-guide:hover{text-decoration:underline}
+@media(max-width:560px){.diet-block{padding:16px}}

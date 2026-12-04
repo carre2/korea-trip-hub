@@ -79,6 +79,7 @@ export default function Header({ locale, nav = {}, labels: ui = {}, festivalTitl
           <a href={`/${locale}/plan/visa/`} onClick={close}>{ui.entry}</a>
           <a href={`/${locale}/plan/airport/`} onClick={close}>{ui.arrival}</a>
           <a href={`/${locale}/destinations/`} onClick={close}>{ui.explore}</a>
+          <a href={`/${locale}/food/`} onClick={close}>{t.food}</a>
           <a href={`/${locale}/guides/`} onClick={close}>{ui.continuePrep}</a>
           <a href={`/${locale}/festivals/`} onClick={close}>{festivalTitle}</a>
           <a href={`/${locale}/kpop/`} onClick={close}>{kwave.navKpop}</a>

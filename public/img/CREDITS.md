@@ -170,3 +170,23 @@ All photographic images are sourced from free/openly-licensed collections and at
 | kpop/olympic-hall | Photo: Tildin Han / Wikimedia Commons · CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Seoul_Olympic_Hall.jpg) |
 | kpop spots: COEX, Hongdae | reuse of dest images (see Destinations) | — |
 | hero-bg/kpop (home K-pop tile) | Photo: The White House / Wikimedia Commons · Public domain (U.S. federal government work) — BTS at the White House, May 31, 2022 | [Commons](https://commons.wikimedia.org/wiki/File:BTS_at_the_White_House_on_May_31,_2022.jpg) |
+
+## Food dishes added 2026-12 (halal/vegan food-category refresh)
+
+- mandu.jpg — Photo: 국립국어원 / Wikimedia Commons · CC BY-SA 2.0 KR — https://commons.wikimedia.org/wiki/File:Jjinmandu_(steamed_dumplings).jpg
+- jokbal.jpg — Photo: Nesnad / Wikimedia Commons · CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Jokbal_on_a_plate_2011.jpg
+- yukhoe.jpg — Photo: Piotrus / Wikimedia Commons · CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Yukhoe_(Korean_raw_beef_dish).jpg
+- seolleongtang.jpg — Photo: 이동원 / Wikimedia Commons · CC0 — https://commons.wikimedia.org/wiki/File:Seolleongtang.jpg
+- kongguksu.jpg — Photo: egg / Wikimedia Commons · CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Korean_noodles-Kongguksu-01.jpg
+- gopchang.jpg — Photo: Db9023 / Wikimedia Commons · CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Gopchang.JPG
+- dwaeji-gukbap.jpg — Photo: LWY / Wikimedia Commons · CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Korean.cuisine-Dwaeji.gukbap-01.jpg
+- jeonju-bibimbap.jpg — Photo: cube300 / Wikimedia Commons · CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Korean_cuisine-Jeonju_bibimbap-02.jpg
+- andong-jjimdak.jpg — Photo: shizu k / Wikimedia Commons · CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Korean_cuisine-Andong_jjimdak-01.jpg
+- chodang-sundubu.jpg — Photo: titanium22 / Wikimedia Commons · CC BY-SA 2.0 — https://commons.wikimedia.org/wiki/File:Korean_stew-Sundubu_jjigae-05.jpg
+- makchang.jpg — Photo: Merkurix / Wikimedia Commons · CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Korean.food-Makchang-01.jpg
+- dak-gangjeong.jpg — Photo: hyun chun kim / Wikimedia Commons · CC0 — https://commons.wikimedia.org/wiki/File:Dak-gangjeong_3.jpg
+- chungmu-gimbap.jpg — Photo: Junho Jung / Wikimedia Commons · CC BY 3.0 — https://commons.wikimedia.org/wiki/File:Korea-Tongyeong_food-Chungmu_gimbap-01.jpg
+- wang-galbi.jpg — Photo: 김태경 / Wikimedia Commons · CC0 — https://commons.wikimedia.org/wiki/File:Galbi-gui_1.jpg
+- tteok-galbi.jpg — Photo: ArgentumFerrum / Wikimedia Commons · CC0 — https://commons.wikimedia.org/wiki/File:Tteok-galbi.jpg
+- hwangnam-ppang.jpg — Photo: 아침꿀물 / Wikimedia Commons · CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Korean_food-Gyeongju_bread-2009-01.jpg
+- heuk-dwaeji.jpg — Photo: moso / Wikimedia Commons · CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Korean_Barbecue-Samgyeopsal-01.jpg
