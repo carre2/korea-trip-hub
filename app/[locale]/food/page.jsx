@@ -48,7 +48,7 @@ export function generateMetadata({ params }) {
 
 import SavePlace from "../../../components/SavePlace";
 
-function Card({ item, tagBg, tagColor, locale }) {
+function Card({ item, tagBg, tagColor, locale, t }) {
   const im = foodImages[item.key];
   const featured = [...food.eat, ...food.make].slice(0, 4).findIndex(entry => entry.key === item.key);
   return (
@@ -66,6 +66,13 @@ function Card({ item, tagBg, tagColor, locale }) {
         <h3>{item.n}</h3><SavePlace id={`food:${item.key}`} locale={locale} />
         <p>{item.d}</p>
         {item.mapq && <NearbyEats q={item.mapq} label={item.n} />}
+        {item.guides && locale && t && (
+          <div className="food-guide-links">
+            {item.guides.map((g) => (
+              <a key={g.slug} className="food-city-link" href={`/${locale}/guides/${g.slug}/`}>📖 {t[g.label]} →</a>
+            ))}
+          </div>
+        )}
         {item.city && locale && (
           <a className="food-city-link" href={`/${locale}/stay/${item.city}/`}>🏨 {item.tag} →</a>
         )}
@@ -107,14 +114,14 @@ export default function Food({ params }) {
         <h3 style={{ fontSize: 18, fontWeight: 800, margin: "8px 0 14px" }}>🍜 {t.eat}</h3>
         <div className="grid g4">
           {eat.map((i) => (
-            <Card key={i.n} item={i} tagBg="var(--primary-soft)" tagColor="var(--primary)" />
+            <Card key={i.n} item={i} tagBg="var(--primary-soft)" tagColor="var(--primary)" locale={locale} t={t} />
           ))}
         </div>
 
         <h3 style={{ fontSize: 18, fontWeight: 800, margin: "30px 0 14px" }}>🥢 {t.make}</h3>
         <div className="grid g4">
           {make.map((i) => (
-            <Card key={i.n} item={i} tagBg="var(--amber-soft)" tagColor="var(--amber)" />
+            <Card key={i.n} item={i} tagBg="var(--amber-soft)" tagColor="var(--amber)" locale={locale} t={t} />
           ))}
         </div>
 
@@ -133,7 +140,7 @@ export default function Food({ params }) {
             <p style={{ color: "var(--muted)", margin: "0 0 14px", fontSize: 14 }}>{t.regionalSub || "Every region has its own signature dish. Tap a city to see where to stay nearby."}</p>
             <div className="grid g4">
               {regional.map((i) => (
-                <Card key={i.n} item={i} tagBg="var(--jade-soft)" tagColor="var(--jade)" locale={locale} />
+                <Card key={i.n} item={i} tagBg="var(--jade-soft)" tagColor="var(--jade)" locale={locale} t={t} />
               ))}
             </div>
           </>
