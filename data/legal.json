@@ -1,6 +1,6 @@
 {
   "_note": "Legal/trust content SSOT (English base). Per-locale translations live in data/legal.<locale>.json. Content MUST reflect the site's ACTUAL practices — no invented claims, entities, or figures. Data controller & contact: Korea Trip Hub / contact@ktriphub.com.",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "order": [
     "about",
     "operator",
@@ -118,7 +118,7 @@
         {
           "h": "What we collect",
           "body": [
-            "Analytics (with your consent): if you accept, Google Analytics 4 collects pseudonymous usage data — pages viewed, device and browser type, approximate location derived from your IP address, and the page that referred you — to help us understand how the site is used. Analytics are denied by default until you accept.",
+            "Analytics: Google Analytics 4 collects pseudonymous usage data — pages viewed, device and browser type, approximate location derived from your IP address, and the page that referred you — to help us understand how the site is used. In the EEA, the UK and Switzerland this is denied by default until you accept; elsewhere it is on by default and you can opt out at any time from Cookie settings in the footer.",
             "Hosting logs: our host, Cloudflare, processes technical data such as IP address and user-agent to deliver and secure the site.",
             "Feedback (optional): if you submit a tip through our feedback form (Google Forms), we receive what you choose to enter. We do not run accounts, logins, or newsletters, and we do not sell personal data."
           ]
@@ -126,7 +126,7 @@
         {
           "h": "Cookies",
           "body": [
-            "A first-party cookie stores your consent choice so we don't ask on every page. Google Analytics cookies are only set after you accept. You can change your choice at any time from the cookie banner or by clearing cookies in your browser."
+            "A first-party cookie stores your consent choice so we don’t ask on every page. In the EEA, the UK and Switzerland, analytics and advertising cookies are set only after you accept; elsewhere they are set by default until you opt out. You can change your choice at any time from the cookie banner or Cookie settings in the footer, or by clearing cookies in your browser."
           ],
           "list": [
             "Consent choice — first-party — stores accept/reject — up to 12 months.",
@@ -136,7 +136,7 @@
         {
           "h": "Legal bases",
           "body": [
-            "We rely on your consent for analytics cookies, and on our legitimate interest in delivering and securing the site for basic hosting logs."
+            "In the EEA, the UK and Switzerland we rely on your consent for analytics and advertising cookies. Where local law does not require prior consent, we rely on our legitimate interest in providing a free, ad-supported service, and you can opt out at any time. For basic hosting logs we rely on our legitimate interest in delivering and securing the site."
           ]
         },
         {
@@ -148,7 +148,7 @@
         {
           "h": "Advertising",
           "body": [
-            "We display third-party advertising through Google AdSense. AdSense and its partners may set advertising cookies to deliver and measure ads; these run only with your consent, which you give or decline in our cookie banner and can change at any time. You can also manage ad personalisation in Google's Ads Settings."
+            "We display third-party advertising through Google AdSense; AdSense and its partners may set advertising cookies to deliver and measure ads. In the EEA, the UK and Switzerland these run only if you accept in our cookie banner. Elsewhere, ads are shown by default and you can opt out at any time from Cookie settings in the footer. You can also manage ad personalisation in Google’s Ads Settings."
           ]
         },
         {

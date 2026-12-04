@@ -1,29 +1,31 @@
 "use client";
 
 // Cookie-consent banner. One choice covers analytics (Google Consent Mode v2, denied by
-// default in the layout) and advertising (AdSenseLoader loads nothing until granted).
-// The footer's cookie-settings button reopens it. No third-party CMP script.
+// default in the layout) and advertising. It is shown automatically ONLY in regions that
+// require opt-in (EEA / UK / Switzerland — see lib/consent.mjs); elsewhere ads/analytics
+// serve by default and the banner never auto-opens. The footer's cookie-settings button
+// reopens it in any region so a visitor can opt out. No third-party CMP script.
 import { useEffect, useState } from "react";
-import { adsAllowed, hasAnswered, saveConsent } from "../lib/consent.mjs";
+import { hasAnswered, saveConsent, detectCountry, consentRequired, applyConsentMode } from "../lib/consent.mjs";
 
 export default function ConsentBanner({ t = {}, privacyHref = "/en/legal/privacy/" }) {
   const [show, setShow] = useState(false);
 
   useEffect(() => {
-    if (!hasAnswered()) setShow(true);
+    let cancelled = false;
+    detectCountry().then((country) => {
+      if (!cancelled && consentRequired(country) && !hasAnswered()) setShow(true);
+    });
     const open = () => setShow(true);
     window.addEventListener("kth-consent-open", open);
-    return () => window.removeEventListener("kth-consent-open", open);
+    return () => { cancelled = true; window.removeEventListener("kth-consent-open", open); };
   }, []);
 
   function decide(granted) {
-    const adsWereOn = adsAllowed();
+    // True whichever way ads were enabled (explicit grant or region default serve).
+    const adsWereOn = typeof document !== "undefined" && !!document.getElementById("adsense");
     saveConsent(granted);
-    if (typeof window !== "undefined" && typeof window.gtag === "function") {
-      window.gtag("consent", "update", {
-        analytics_storage: granted ? "granted" : "denied",
-      });
-    }
+    applyConsentMode(granted);
     window.dispatchEvent(new Event('kth-consent-change'));
     setShow(false);
     // A running ad script cannot be unloaded, so withdrawing consent needs a fresh page.
