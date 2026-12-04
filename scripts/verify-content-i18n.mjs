@@ -141,7 +141,15 @@ function compare(base, ov, at, ctx) {
     if (placeholders(base) !== placeholders(ov)) errors.push(`${ctx}: ${at} changed template placeholders`);
   }
 
-  if (!HANGUL_OK.has(ctx.locale) && HANGUL.test(ov)) errors.push(`${ctx}: ${at} — Korean text leaked`);
+  if (!HANGUL_OK.has(ctx.locale) && HANGUL.test(ov)) {
+    // Glossary Hangul carried verbatim from the English source (e.g. an ingredient
+    // label "돼지고기 (pork)" or a phrase to show staff "채식 주세요") is intentional,
+    // not an untranslated leak. Allow a Hangul run only if the same run is present in
+    // the English base at this path; any Hangul NOT in the base is still a real leak.
+    const baseRuns = typeof base === "string" ? new Set(base.match(/[가-힣]+/g) || []) : new Set();
+    const leaked = [...new Set(ov.match(/[가-힣]+/g) || [])].filter((run) => !baseRuns.has(run));
+    if (leaked.length) errors.push(`${ctx}: ${at} — Korean text leaked (${leaked.slice(0, 3).join(", ")})`);
+  }
   const have = normalizeDigits(ov).toLowerCase();
   for (const [tok, soft] of tokens(base)) {
     // Decimal comma vs point, and thousands separators, differ by locale:
