@@ -32,6 +32,19 @@ import foodBn from "../../../data/food.bn.json";
 const foodI18n = { ja: foodJa, zh: foodZh, "zh-TW": foodZhTW, es: foodEs, fr: foodFr, de: foodDe, pt: foodPt, it: foodIt, ru: foodRu, ko: foodKo, vi: foodVi, th: foodTh, id: foodId, tr: foodTr, fil: foodFil, ms: foodMs, hi: foodHi, ar: foodAr, bn: foodBn };
 const merge = (base, ov) => base.map((it, i) => ({ ...it, ...((ov && ov[i]) || {}) }));
 
+// Honest dietary indicator per regional dish (data: data/food.json regional[].diet).
+// We never claim a dish is "halal certified" — we flag pork (clearly not halal),
+// meat (confirm certification), seafood (usually permissible, confirm prep), and
+// positive veg/vegan where accurate. Labels: messages/<locale>.json food.diet*.
+const DIET_META = {
+  pork:      { icon: "🐷", key: "dietPork",      cls: "pork" },
+  porkMaybe: { icon: "🐷", key: "dietPorkMaybe", cls: "maybe" },
+  meat:      { icon: "🍖", key: "dietMeat",      cls: "meat" },
+  seafood:   { icon: "🦐", key: "dietSeafood",   cls: "sea" },
+  vegOption: { icon: "🥬", key: "dietVegOption", cls: "veg" },
+  vegan:     { icon: "🌱", key: "dietVegan",     cls: "veg" },
+};
+
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
@@ -65,6 +78,11 @@ function Card({ item, tagBg, tagColor, locale, t }) {
       </div>
       <div className="cbody">
         <h3>{item.n}</h3><SavePlace id={`food:${item.key}`} locale={locale} />
+        {item.diet && DIET_META[item.diet] && t && t[DIET_META[item.diet].key] && (
+          <span className={`food-diet food-diet-${DIET_META[item.diet].cls}`}>
+            <span aria-hidden="true">{DIET_META[item.diet].icon}</span> {t[DIET_META[item.diet].key]}
+          </span>
+        )}
         <p>{item.d}</p>
         {item.mapq && <NearbyEats q={item.mapq} label={item.n} />}
         {item.guides && locale && t && (
@@ -148,7 +166,14 @@ export default function Food({ params }) {
         {regional.length > 0 && (
           <>
             <h3 style={{ fontSize: 18, fontWeight: 800, margin: "30px 0 6px" }}>🗺️ {t.regional || "Regional specialties — worth the trip"}</h3>
-            <p style={{ color: "var(--muted)", margin: "0 0 14px", fontSize: 14 }}>{t.regionalSub || "Every region has its own signature dish. Tap a city to see where to stay nearby."}</p>
+            <p style={{ color: "var(--muted)", margin: "0 0 10px", fontSize: 14 }}>{t.regionalSub || "Every region has its own signature dish. Tap a city to see where to stay nearby."}</p>
+            {t.dietNote && (
+              <p className="food-diet-legend">
+                {t.dietNote}{" "}
+                {diet.jumpHalal && <a href="#diet-halal">{diet.jumpHalal}</a>}
+                {diet.jumpVegan && <> · <a href="#diet-vegan">{diet.jumpVegan}</a></>}
+              </p>
+            )}
             <div className="grid g4">
               {regional.map((i) => (
                 <Card key={i.n} item={i} tagBg="var(--jade-soft)" tagColor="var(--jade)" locale={locale} t={t} />
