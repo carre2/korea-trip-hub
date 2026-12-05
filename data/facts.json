@@ -746,6 +746,26 @@
       "internal_notes": "Verified against the Yangon embassy Short-term (C-3) Issuing Instruction (overseas.mofa.go.kr/mm-en, m_2090 seq=738921, posted 2016-09-28): single-entry US$40 (stay <=90 days), double-entry US$70 (2 entries within 6 months), multiple-entry US$90 (30-day stays per entry; 1/2/5-year validity tiers by prior travel). No official processing time stated on the page. Jeju exclusion confirmed from the MOFA Jeju visa-free notice (sg-en m_2435 seq=761394, posted 2026-01-02) listing 23 excluded nationalities including Myanmar. Fee page is ~9 years old; treat fee as volatile."
     },
     {
+      "id": "visa-laos-c3",
+      "tier": "VOLATILE",
+      "claim": "Lao passport holders need a C-3 short-term visit (tourist) visa for mainland Korea, submitted through the Korea Visa Application Center (KVAC) in Vientiane (visaforkorea-la.com) on behalf of the embassy, after filling the form on the Korea Visa Portal (visa.go.kr). Tourist (discretionary) examination takes about 8–10 working days; the KVAC charges a service fee of 400,000 kip per application, and the Korean visa fee is separate. Jeju Island allows visa-free entry up to 30 days (Jeju-only, direct flights). Documents must be issued within the last 3 months and fees are non-refundable.",
+      "value": {
+        "visa_type": "C-3 short-term visit (tourist)",
+        "max_stay": "90 days",
+        "apply_at": "KVAC Vientiane (visaforkorea-la.com), on behalf of the embassy",
+        "processing": "about 8–10 working days (tourist/discretionary visas)",
+        "service_fee": "KVAC service fee 400,000 kip per application (Korean visa fee charged separately)",
+        "jeju_visa_free": "up to 30 days (Jeju only, direct flights)"
+      },
+      "source": "https://overseas.mofa.go.kr/la-ko/brd/m_1861/view.do?seq=1324759&page=1",
+      "source_name": "Embassy of the Republic of Korea in Laos (MOFA) — Vientiane KVAC notice",
+      "verified": "2026-12-05",
+      "recheck_after": "2027-03-05",
+      "status": "VERIFIED",
+      "notes": "Summary only — students, business owners, sponsored and other categories must follow their own section of the official requirements. Applications are submitted through the Korea Visa Application Center (KVAC) in Vientiane (visaforkorea-la.com), not walk-in at the embassy; diplomatic (A-2) categories still apply at the embassy. The 400,000 kip fee is the KVAC service fee; the Korean visa issuance fee is separate — confirm current amounts at the KVAC and visa.go.kr before you book. Documents must be issued within the last 3 months and submitted documents and fees are not refundable. Jeju visa-free (up to 30 days, direct flights only) applies because Laos is not on the Ministry of Justice excluded-nationality list, which can change. Approval and entry are not guaranteed.",
+      "internal_notes": "Verified via the Vientiane embassy 사증 Visa board (overseas.mofa.go.kr/la-ko, m_1861): KVAC notice seq=1324759 (posted 2026-09-07, updated 2026-12-04) — since 2026-09-07 applications go through the Korea Visa Application Center in Vientiane (visaforkorea-la.com, operated by Hanatour; 1F Vientiane Life Center, Nongchan Village, Sisattanak District); tourist/discretionary (여행 등 재량사증) 8-10 working days; marriage-immigrant 2-3 months; labour-dispatch 5 working days; KVAC service fee 400,000 kip per application (A-2 diplomatic excluded). Application-notes seq=1324752 (updated 2026-04-01): docs within 3 months, submitted docs/fees non-refundable, C-3 repeated near-90-day entries can be refused. Jeju exclusion list (sg-en m_2435 seq=761394, 2026-01-02) lists 23 nationalities; Laos NOT among them so Jeju visa-free eligible (30-day figure is the standard Jeju visa-free stay, not restated on that notice). Korean visa issuance fee not published Laos-specifically; not invented."
+    },
+    {
       "id": "visa-philippines-c3",
       "tier": "VOLATILE",
       "claim": "Filipino passport holders need a C-3-9 tourist visa for mainland Korea. For Filipino applicants: stays of 59 days or less have no visa issuance fee; stays of 60–90 days cost PHP 2,000. KVAC charges are separate; an agency may add a service fee. Effective 2026-11-03: ordinary C-3 processing is 14 working days; express applications remain 5 working days. Check express eligibility separately.",
