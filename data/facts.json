@@ -704,6 +704,27 @@
       "notes": "A visa-free scheme for approved Chinese tour groups (3+) ran Sep 2025–Jun 2026; check whether it has been extended before relying on it. Jeju-only visa-free requires direct flights without mainland transit."
     },
     {
+      "id": "visa-cambodia-c3",
+      "tier": "VOLATILE",
+      "claim": "Cambodian passport holders need a C-3 short-term visit (tourist) visa for mainland Korea, applied for at the Korean Embassy in Phnom Penh after filling the form on the Korea Visa Portal (visa.go.kr). Individual fee US$40 for a stay of 90 days or less (multiple-entry US$90); examination about 7 working days. Jeju Island allows visa-free entry up to 30 days (Jeju-only, direct flights). A group tourist visa through a designated travel agency has no visa fee (about 5 working days) and is K-ETA exempt.",
+      "value": {
+        "visa_type": "C-3 short-term visit (tourist)",
+        "max_stay": "90 days",
+        "fee": "US$40 individual (stay 90 days or less); multiple-entry US$90; express US$70",
+        "processing": "about 7 working days (express about 3 working days)",
+        "apply_at": "Korean Embassy, Phnom Penh (form on visa.go.kr)",
+        "jeju_visa_free": "up to 30 days (Jeju only, direct flights)",
+        "group_tour": "no visa fee via designated agency, about 5 working days, K-ETA exempt"
+      },
+      "source": "https://overseas.mofa.go.kr/kh-en/brd/m_25536/view.do?seq=5",
+      "source_name": "Embassy of the Republic of Korea in Cambodia (MOFA) — visa fee & examination notice",
+      "verified": "2026-12-05",
+      "recheck_after": "2027-03-05",
+      "status": "VERIFIED",
+      "notes": "Summary only — students, business owners, sponsored and other categories must follow their own section of the embassy's official requirements. Fees and the Jeju excluded-nationality list can change; confirm at the embassy and visa.go.kr before you book. Examination is counted from the day after the application is received and can be extended if documents must be supplemented or an interview is needed. Approval and entry are not guaranteed.",
+      "internal_notes": "Verified against the Phnom Penh embassy Visa Announcement board (m_25536, seq=5 'Notification of fees and estimated examination period according to Visa types'): individual C-3 short-term visit US$40 / about 7 working days; express US$70 / about 3 working days; group tourist via designated agency no fee / about 5 working days; single-entry US$40 (<=90 days) or US$60 (>=91 days); multiple-entry US$90. Jeju-only visa-free confirmed by Cambodia's absence from the excluded-nationality list."
+    },
+    {
       "id": "visa-philippines-c3",
       "tier": "VOLATILE",
       "claim": "Filipino passport holders need a C-3-9 tourist visa for mainland Korea. For Filipino applicants: stays of 59 days or less have no visa issuance fee; stays of 60–90 days cost PHP 2,000. KVAC charges are separate; an agency may add a service fee. Effective 2026-11-03: ordinary C-3 processing is 14 working days; express applications remain 5 working days. Check express eligibility separately.",
