@@ -14,6 +14,7 @@ export default function VisaCountryGuide({ guide, m }) {
   // locale's messages, falling back to the English base in facts.json.
   const ftr = (f && m?.facts && m.facts[g.factId]) || {};
   const fLabels = m?.factLabels || {};
+  const fVals = m?.factValueLabels || {};
   const fClaim = ftr.claim || f?.claim;
   const fNotes = ftr.notes || f?.notes;
   const REQ = {
@@ -85,7 +86,7 @@ export default function VisaCountryGuide({ guide, m }) {
           {f.value && (
             <ul className="factvals">
               {Object.entries(f.value).map(([k, v]) => (
-                <li key={k}><span>{g.factLabels?.[k] || fLabels[k] || k.replace(/_/g, " ")}</span><b>{g.factValueLabels?.[String(v)] || String(v)}</b></li>
+                <li key={k}><span>{g.factLabels?.[k] || fLabels[k] || k.replace(/_/g, " ")}</span><b>{g.factValueLabels?.[String(v)] || fVals[String(v)] || String(v)}</b></li>
               ))}
             </ul>
           )}
