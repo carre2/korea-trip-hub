@@ -8,9 +8,9 @@ const entry=read('data/entry-guidance.json');
 const countries=fs.readdirSync('data/visa').filter(x=>x.endsWith('.json')&&!x.includes('.i18n.')).map(x=>x.slice(0,-5));
 // Official K-ETA eligible-country list, checked 2026-10-05:
 // https://www.k-eta.go.kr/portal/guide/viewetaalification.do
-const eligible=new Set(['usa','japan','uk','canada','australia','taiwan','hongkong','singapore','malaysia','thailand','kazakhstan']);
+const eligible=new Set(['usa','japan','uk','canada','australia','taiwan','hongkong','macau','singapore','malaysia','thailand','kazakhstan']);
 test('all country verdicts match the official ordinary-passport K-ETA eligibility split',()=>{
- assert.equal(countries.length,22);
+ assert.equal(countries.length,23);
  for(const code of countries)assert.equal(read(`data/visa/${code}.json`).verdict.need,!eligible.has(code),code);
 });
 test('K-ETA-required nationality FAQ answers include the age exemption qualification',()=>{
@@ -76,7 +76,7 @@ test('Indonesia tourist submission and checklist preserve official category boun
 });
 
 test('temporary K-ETA waiver guides preserve conditional arrival declarations',()=>{
- for(const country of ['japan','usa','uk','canada','australia','taiwan','hongkong','singapore']){
+ for(const country of ['japan','usa','uk','canada','australia','taiwan','hongkong','macau','singapore']){
   const b=read(`data/visa/${country}.json`),ov=read(`data/visa/${country}.i18n.json`);
   for(const l of locales){
    const g=l==='en'?b:ov[l];
@@ -88,7 +88,7 @@ test('temporary K-ETA waiver guides preserve conditional arrival declarations',(
   }
  }
 });
-if(process.argv.includes('--export'))test('all 264 exported country pages and 12 hubs show the correct scoped guidance',()=>{
+if(process.argv.includes('--export'))test('all 276 exported country pages and 12 hubs show the correct scoped guidance',()=>{
  for(const locale of locales){
   for(const country of countries){
    const html=fs.readFileSync(`out/${locale}/visa/${country}/index.html`,'utf8');
