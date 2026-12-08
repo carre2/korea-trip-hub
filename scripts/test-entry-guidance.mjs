@@ -82,7 +82,7 @@ test('temporary K-ETA waiver guides preserve conditional arrival declarations',(
    const g=l==='en'?b:ov[l];
    assert.equal(g.documents.rows[1].req,'conditional',`${l}/${country}`);
    assert.ok(g.steps.items[1].detail.includes(entry[l].arrival));
-   assert.ok(g.steps.items[0].detail.includes('2026-12-31'));
+   assert.ok(g.steps.items[0].detail.includes('2027-12-31'));
    assert.ok(g.documents.rows[1].how.includes('72'));
    assert.ok(g.documents.rows[1].how.includes('3'));
   }
