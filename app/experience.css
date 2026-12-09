@@ -59,6 +59,11 @@ nav.links a {white-space:normal;font-size:1.125rem;line-height:1.4;min-height:44
 .journey-kwave .journey-start-grid {grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(min-width:600px) and (max-width:1100px){.journey-kwave .journey-start-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-kwave .journey-start-card:last-child{grid-column:auto}}
 @media(max-width:600px){.journey-kwave .journey-start-grid{grid-template-columns:1fr}}
+.season-hub {background:linear-gradient(180deg,var(--surface-3),var(--surface-2));border-top:1px solid var(--border);border-bottom:1px solid var(--border);border-radius:0;padding-block:32px 36px}
+.season-hub .eyebrow {color:var(--primary)}
+.season-hub-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+.season-hub .kwave-emoji {font-size:28px}
+@media(max-width:600px){.season-hub-grid{grid-template-columns:1fr}}
 .journey-kwave .kwave-book {margin-top:20px;font-size:1rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
 .journey-kwave .kwave-book a {color:var(--primary);font-weight:600;text-decoration:none}
 .journey-kwave .kwave-book a:hover {text-decoration:underline}

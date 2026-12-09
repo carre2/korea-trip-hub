@@ -1,0 +1,99 @@
+{
+  "_README": "Seasonal home banner copy per locale (winter + Seollal). Surfaces two EXISTING guides as a timely entry point: /guides/winter-in-korea/ and /guides/lunar-new-year/, plus a link to /festivals/. Short localized labels only — NO dates, prices or invented facts (exact Seollal date and festival schedules live inside the guides and /festivals). Swap copy seasonally (e.g. spring → cherry-blossom) from app/[locale]/page.jsx.",
+  "en": {
+    "eyebrow": "In season now",
+    "title": "Winter & Lunar New Year",
+    "sub": "Snow season is here and Seollal is on the way — plan around Korea's most festive winter weeks.",
+    "allFestivals": "All festivals",
+    "winter": { "title": "Winter in Korea", "sub": "Snow, ice festivals, skiing and what to pack for the cold." },
+    "seollal": { "title": "Lunar New Year (Seollal)", "sub": "What's open and closed, and how to travel over the holiday." }
+  },
+  "ko": {
+    "eyebrow": "지금 제철",
+    "title": "겨울 여행 & 설 연휴",
+    "sub": "눈 시즌이 시작됐고 설날도 코앞 — 한국의 가장 축제 같은 겨울을 미리 계획하세요.",
+    "allFestivals": "축제 전체 보기",
+    "winter": { "title": "겨울의 한국", "sub": "눈·얼음축제·스키, 그리고 추위 대비 준비물." },
+    "seollal": { "title": "설날 (음력설)", "sub": "문 여는 곳·닫는 곳과 연휴 여행 요령." }
+  },
+  "ja": {
+    "eyebrow": "今が旬",
+    "title": "冬の旅 & ソルラル（旧正月）",
+    "sub": "雪のシーズン到来、ソルラルも間近。韓国でいちばん華やぐ冬を今から計画。",
+    "allFestivals": "お祭り一覧",
+    "winter": { "title": "冬の韓国", "sub": "雪・氷まつり・スキー、寒さ対策の持ち物まで。" },
+    "seollal": { "title": "ソルラル（旧正月）", "sub": "開いている店・休みの店、連休中の移動のコツ。" }
+  },
+  "zh-TW": {
+    "eyebrow": "當季推薦",
+    "title": "冬季之旅與韓國春節",
+    "sub": "雪季已到，春節將至——提前規劃韓國最有節慶氣氛的冬天。",
+    "allFestivals": "全部節慶",
+    "winter": { "title": "冬季韓國", "sub": "賞雪、冰雪慶典、滑雪，以及防寒行李清單。" },
+    "seollal": { "title": "韓國春節（Seollal）", "sub": "哪些店營業、哪些休息，以及連假出行攻略。" }
+  },
+  "zh": {
+    "eyebrow": "当季推荐",
+    "title": "冬季之旅与韩国春节",
+    "sub": "雪季已到，春节将至——提前规划韩国最有节日气氛的冬天。",
+    "allFestivals": "全部节庆",
+    "winter": { "title": "冬季韩国", "sub": "赏雪、冰雪庆典、滑雪，以及防寒行李清单。" },
+    "seollal": { "title": "韩国春节（Seollal）", "sub": "哪些店营业、哪些关门，以及假期出行攻略。" }
+  },
+  "id": {
+    "eyebrow": "Sedang musimnya",
+    "title": "Musim Dingin & Tahun Baru Imlek (Seollal)",
+    "sub": "Musim salju telah tiba dan Seollal segera datang — rencanakan minggu-minggu paling meriah di musim dingin Korea.",
+    "allFestivals": "Semua festival",
+    "winter": { "title": "Musim dingin di Korea", "sub": "Salju, festival es, ski, dan apa yang harus dibawa untuk cuaca dingin." },
+    "seollal": { "title": "Tahun Baru Imlek (Seollal)", "sub": "Apa yang buka dan tutup, serta cara bepergian selama liburan." }
+  },
+  "ms": {
+    "eyebrow": "Tepat pada musimnya",
+    "title": "Musim Sejuk & Tahun Baru Lunar (Seollal)",
+    "sub": "Musim salji telah tiba dan Seollal semakin hampir — rancang minggu paling meriah pada musim sejuk Korea.",
+    "allFestivals": "Semua festival",
+    "winter": { "title": "Musim sejuk di Korea", "sub": "Salji, pesta ais, ski dan apa yang perlu dibawa untuk cuaca sejuk." },
+    "seollal": { "title": "Tahun Baru Lunar (Seollal)", "sub": "Kedai mana buka dan tutup, serta cara bergerak sepanjang cuti." }
+  },
+  "th": {
+    "eyebrow": "ช่วงนี้กำลังเข้าฤดู",
+    "title": "ฤดูหนาว & วันตรุษ (ซอลลัล)",
+    "sub": "ฤดูหิมะมาแล้วและซอลลัลใกล้เข้ามา — วางแผนเที่ยวช่วงที่คึกคักที่สุดของหน้าหนาวเกาหลี",
+    "allFestivals": "เทศกาลทั้งหมด",
+    "winter": { "title": "ฤดูหนาวในเกาหลี", "sub": "หิมะ เทศกาลน้ำแข็ง สกี และของที่ต้องเตรียมสู้ความหนาว" },
+    "seollal": { "title": "วันตรุษเกาหลี (ซอลลัล)", "sub": "ร้านไหนเปิด-ปิด และวิธีเดินทางช่วงวันหยุด" }
+  },
+  "vi": {
+    "eyebrow": "Đang vào mùa",
+    "title": "Mùa đông & Tết Âm lịch (Seollal)",
+    "sub": "Mùa tuyết đã đến và Seollal đang tới gần — lên kế hoạch cho những tuần lễ hội nhất của mùa đông Hàn Quốc.",
+    "allFestivals": "Tất cả lễ hội",
+    "winter": { "title": "Mùa đông ở Hàn Quốc", "sub": "Tuyết, lễ hội băng, trượt tuyết và cần mang gì khi trời lạnh." },
+    "seollal": { "title": "Tết Âm lịch (Seollal)", "sub": "Nơi nào mở, nơi nào đóng và cách đi lại trong kỳ nghỉ." }
+  },
+  "es": {
+    "eyebrow": "En temporada",
+    "title": "Invierno y Año Nuevo Lunar (Seollal)",
+    "sub": "Llegó la temporada de nieve y se acerca el Seollal: planifica las semanas más festivas del invierno coreano.",
+    "allFestivals": "Todos los festivales",
+    "winter": { "title": "Invierno en Corea", "sub": "Nieve, festivales de hielo, esquí y qué llevar para el frío." },
+    "seollal": { "title": "Año Nuevo Lunar (Seollal)", "sub": "Qué abre y qué cierra, y cómo viajar durante las fiestas." }
+  },
+  "fr": {
+    "eyebrow": "C'est la saison",
+    "title": "Hiver et Nouvel An lunaire (Seollal)",
+    "sub": "La saison de la neige est là et le Seollal approche : planifiez les semaines les plus festives de l'hiver coréen.",
+    "allFestivals": "Tous les festivals",
+    "winter": { "title": "L'hiver en Corée", "sub": "Neige, festivals de glace, ski et quoi emporter contre le froid." },
+    "seollal": { "title": "Nouvel An lunaire (Seollal)", "sub": "Ce qui est ouvert ou fermé, et comment se déplacer pendant les fêtes." }
+  },
+  "ru": {
+    "eyebrow": "Сейчас в сезоне",
+    "title": "Зима и Соллаль (Лунный Новый год)",
+    "sub": "Снежный сезон начался, а Соллаль уже близко — спланируйте поездку на самые праздничные зимние недели Кореи.",
+    "allFestivals": "Все фестивали",
+    "winter": { "title": "Зима в Корее", "sub": "Снег, ледовые фестивали, лыжи и что взять от холода." },
+    "seollal": { "title": "Соллаль (Лунный Новый год)", "sub": "Что открыто и закрыто и как передвигаться в праздники." }
+  }
+}

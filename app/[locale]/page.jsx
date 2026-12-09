@@ -3,6 +3,7 @@ import { pageMeta, webSiteLd } from "../../lib/seo";
 import JsonLd from "../../components/JsonLd";
 import festivalCopies from "../../data/festivals-ui.json";
 import kwaveCopies from "../../data/kwave-ui.json";
+import seasonHubCopies from "../../data/season-hub-ui.json";
 import festivalRegistry from "../../data/festivals.json";
 import {fact} from "../../lib/facts";
 import { klookSearch, creatripUrl, CREATRIP_DEST } from "../../lib/booking";
@@ -98,6 +99,7 @@ export default function Home({ params }) {
   const locale = params?.locale || defaultLocale;
   const m = getMessages(locale), t = m.experience;
   const kw = kwaveCopies[locale];
+  const sh = seasonHubCopies[locale] || seasonHubCopies.en;
   const itineraries = itinFor(locale);
   const destination = (slug) => ({ ...destData.items[slug], ...(destI18n[locale]?.items?.[slug] || {}) });
   const routeOptions = Object.fromEntries(itineraries.order.map((key) => {
@@ -131,6 +133,13 @@ export default function Home({ params }) {
     <JsonLd data={webSiteLd(locale, m.meta.homeTitle, m.meta.homeDesc)} />
     <HeroSlider locale={locale} t={t} languageCount={locales.length} image={destImages.gyeongbokgung} imageLabel={destination('gyeongbokgung').name}><InstallShortcut locale={locale} t={m.install} /></HeroSlider>
     <MyTripNudge locale={locale} label={t.myTrip} />
+    <section className="journey-start wrap season-hub" id="season" aria-label={sh.title}>
+      <div className="sec-head"><div><span className="eyebrow">{sh.eyebrow}</span><h2>{sh.title}</h2><p>{sh.sub}</p></div><a href={`/${locale}/festivals/`}>{sh.allFestivals} →</a></div>
+      <div className="journey-start-grid season-hub-grid">
+        <a className="journey-start-card" href={`/${locale}/guides/winter-in-korea/`}><div className="journey-card-top"><span className="kwave-emoji" aria-hidden="true">❄️</span></div><h3>{sh.winter.title}</h3><p>{sh.winter.sub}</p><span aria-hidden="true" className="journey-arrow">↗</span></a>
+        <a className="journey-start-card" href={`/${locale}/guides/lunar-new-year/`}><div className="journey-card-top"><span className="kwave-emoji" aria-hidden="true">🧧</span></div><h3>{sh.seollal.title}</h3><p>{sh.seollal.sub}</p><span aria-hidden="true" className="journey-arrow">↗</span></a>
+      </div>
+    </section>
     <PlaceReportSearch locale={locale} />
     <AdRails />
     <LandingTools locale={locale} m={{experience:t,visaFinder:m.visaFinder}} countries={visaHubItems(locale).sort((a,b)=>a.name.localeCompare(b.name,locale))} entryCopy={entryRouting[locale]} budget={budgetLabels[locale]} routes={itineraries.order.slice(0,3).map(key=>({key,title:itineraries.items[key].title}))}/>
