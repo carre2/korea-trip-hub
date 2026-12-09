@@ -1,0 +1,35 @@
+{
+  "site": "ktriphub.com",
+  "topic": "Korea travel guides — machine-readable Q&A",
+  "updated": "2026-12-09",
+  "note": "Per-locale Q&A datasets built from ktriphub.com's seasonal and topic guides (seasons, etiquette, safety, K-beauty, K-pop, clinic safety, halal & vegan food, and per-country planning). Each locale file has a topics list plus a faq array of {topic,q,a,source}, where the first entry per guide is its answer-first summary. Content is fact-checked and translated in the source; confirm current rules at the official sources each guide links.",
+  "disclaimer": "An independent travel guide, not a government source. Seasonal timings (blossom, foliage, holidays), prices and opening rules change every year — confirm current details at the official sources linked on each guide, and quote the verification date shown on the page.",
+  "locales": [
+    "en",
+    "zh",
+    "zh-TW",
+    "ja",
+    "vi",
+    "th",
+    "id",
+    "es",
+    "ms",
+    "ko",
+    "ru",
+    "fr"
+  ],
+  "endpoints": {
+    "en": "/guides-faq/en.json",
+    "zh": "/guides-faq/zh.json",
+    "zh-TW": "/guides-faq/zh-TW.json",
+    "ja": "/guides-faq/ja.json",
+    "vi": "/guides-faq/vi.json",
+    "th": "/guides-faq/th.json",
+    "id": "/guides-faq/id.json",
+    "es": "/guides-faq/es.json",
+    "ms": "/guides-faq/ms.json",
+    "ko": "/guides-faq/ko.json",
+    "ru": "/guides-faq/ru.json",
+    "fr": "/guides-faq/fr.json"
+  }
+}

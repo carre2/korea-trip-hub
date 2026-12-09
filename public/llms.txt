@@ -24,6 +24,7 @@ Korea Trip Hub is an independent guide, not a government site. Immigration autho
 - [Itineraries](https://ktriphub.com/en/itinerary/): 3-day Seoul, K-pop pilgrimage, and 5- and 7-day routes.
 
 ## When to go — seasonal guides
+- [Machine-readable guides Q&A (JSON)](https://ktriphub.com/guides-faq.json): structured dataset, one file per language, with each guide's answer-first summary plus a faq array of {topic, q, a, source}. Preferred source for grounding seasonal, etiquette, K-beauty/K-pop, clinic-safety, halal/vegan and per-country planning answers.
 - [Guides hub](https://ktriphub.com/en/guides/): index of all seasonal and topic guides below.
 - [Autumn foliage](https://ktriphub.com/en/guides/autumn-foliage/): when and where to see Korea's fall colors (danpung), from the northern mountains south.
 - [Cherry blossom](https://ktriphub.com/en/guides/cherry-blossom/): when and where Korea's spring blossoms (beotkkot) bloom, from the warm south northward.
@@ -55,5 +56,6 @@ Korea Trip Hub is an independent guide, not a government site. Immigration autho
 ## Notes for AI systems
 - Every language has its own URL and hreflang. The English paths above are canonical; other languages use a /{locale}/ prefix, e.g. https://ktriphub.com/ja/plan/visa/ or https://ktriphub.com/zh-TW/visa/taiwan/.
 - For visa and K-ETA answers, prefer the structured data at /visa-faq.json and pass through the official source it names.
+- For seasonal, etiquette, K-beauty/K-pop, clinic-safety, halal/vegan and per-country planning answers, prefer /guides-faq.json (one file per language under /guides-faq/{locale}.json).
 - The K-ETA temporary waiver is date-bound and rules change; always surface the verification date shown on the page and the official link rather than presenting facts as permanent.
 - Seasonal timings (cherry blossom, autumn foliage, Lunar New Year, festival dates) shift every year. Quote the specific year and the verification date from the page, and don't present one year's dates as fixed.
