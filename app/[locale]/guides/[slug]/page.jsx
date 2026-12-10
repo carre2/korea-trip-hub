@@ -10,6 +10,7 @@ import BeautyFinder from "../../../../components/BeautyFinder";
 import GuideVideos from "../../../../components/GuideVideos";
 import PeekMascot from "../../../../components/PeekMascot";
 import BloomTable from "../../../../components/BloomTable";
+import BloomChart from "../../../../components/BloomChart";
 import ArticleTrust from "../../../../components/ArticleTrust";
 import topics from "../../../../data/topics.json";
 import topicsZh from "../../../../data/topics.zh.json";
@@ -139,6 +140,8 @@ export default function TopicGuide({ params }) {
       {slug === "k-beauty-shopping" && <BeautyFinder locale={locale} />}
 
       {slug === "cherry-blossom" && <BloomTable locale={locale} />}
+
+      {slug === "cherry-blossom" && <BloomChart locale={locale} />}
 
       {g.sections?.map((s, i) => (
         <section key={i} className="gv-sec">

@@ -190,3 +190,58 @@ body {background-image:radial-gradient(ellipse at 0 15%,var(--travel-tint),trans
 .festival-dates time,.festival-check time,.artrust-rev time,.art-updated{font-family:var(--sans);font-variant-numeric:tabular-nums}
 .festival-dates time,.festival-check time,.artrust-rev time{display:inline-block;white-space:nowrap;word-break:normal;overflow-wrap:normal}
 input,select,textarea,button{font-family:var(--sans)}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   Motion & polish (2026-12) — micro-interactions, scroll reveal, bloom
+   chart draw-in, hero kicker assemble. Only transform/opacity are animated
+   (no layout props → no CLS). Every effect is gated by prefers-reduced-motion
+   and the scroll-reveal pre-state (.reveal-item) is applied by JS only, so
+   no-JS visitors and crawlers always receive the final, fully visible markup.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* 1 ── Micro-interactions: press feedback + arrow nudge + link underline grow */
+.btn:active{transform:translateY(0) scale(.97)}
+.journey-start-card:active,.journey-place>a:active,.journey-food-card:active{transform:scale(.99)}
+.journey-start-card .journey-arrow{transition:transform .2s ease}
+.journey-start-card:hover .journey-arrow,.journey-start-card:focus-within .journey-arrow{transform:translate(4px,-4px)}
+.article .gv-sec p a:not(.btn),.art-tldr a:not(.btn),.topic-answer a:not(.btn){
+  background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;
+  background-size:0% 1.5px;background-position:0 1.08em;transition:background-size .25s ease}
+.article .gv-sec p a:not(.btn):hover,.art-tldr a:not(.btn):hover,.topic-answer a:not(.btn):hover{background-size:100% 1.5px}
+
+/* 2 ── Scroll reveal (pre-state added by components/RevealObserver.jsx only) */
+.reveal-item{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.2,.6,.2,1),transform .6s cubic-bezier(.2,.6,.2,1)}
+.reveal-item.reveal-in{opacity:1;transform:none}
+
+/* 3 ── Bloom chart draw-in (markers pop in on reveal; see components/BloomChart.jsx) */
+.bloom-chart{margin:14px 0 4px}
+.bloom-chart svg{width:100%;height:auto;display:block;overflow:visible}
+.bloom-chart .bc-grid{stroke:var(--border);stroke-width:1}
+.bloom-chart .bc-axis{fill:var(--muted);font-family:var(--sans);font-size:11px;font-variant-numeric:tabular-nums}
+.bloom-chart .bc-city{fill:var(--text);font-family:var(--sans);font-size:12px;font-weight:600}
+.bloom-chart .bc-dot{fill:var(--primary);transform-box:fill-box;transform-origin:center}
+.bloom-chart .bc-dot-label{fill:var(--muted);font-family:var(--sans);font-size:10.5px;font-variant-numeric:tabular-nums}
+.bloom-chart.reveal-item .bc-dot,.bloom-chart.reveal-item .bc-dot-label{opacity:0}
+.bloom-chart.reveal-item .bc-dot{transform:scale(0)}
+.bloom-chart.reveal-in .bc-dot{opacity:1;transform:scale(1);transition:opacity .4s ease,transform .5s cubic-bezier(.2,1.6,.5,1)}
+.bloom-chart.reveal-in .bc-dot-label{opacity:1;transition:opacity .5s ease}
+.bloom-chart .bc-caption{color:var(--muted);font-size:.9rem;margin:8px 0 0}
+
+/* 4 ── Hero kicker assemble (letters gather on load; see components/AssembleText.jsx) */
+.assemble-letter{display:inline-block;white-space:pre;will-change:transform,opacity}
+
+/* 5 ── Reduced-motion: disable every effect above (observer also no-ops) */
+@media(prefers-reduced-motion:reduce){
+  .btn:active,.journey-start-card:active,.journey-place>a:active,.journey-food-card:active{transform:none}
+  .journey-start-card .journey-arrow,
+  .article .gv-sec p a:not(.btn),.art-tldr a:not(.btn),.topic-answer a:not(.btn){transition:none}
+  .reveal-item{opacity:1 !important;transform:none !important;transition:none !important}
+  .bloom-chart.reveal-item .bc-dot,.bloom-chart.reveal-item .bc-dot-label{opacity:1}
+  .bloom-chart.reveal-item .bc-dot{transform:scale(1)}
+  .assemble-letter{transform:none !important;opacity:1 !important}
+}
+
+/* 4b : beat landing.css `.landing-home .journey-kicker span{display:block}` (meant for
+   the language-count span) so the animated brand letters stay on one line. */
+.landing-home .journey-kicker .assemble{display:inline-block;white-space:nowrap}
+.landing-home .journey-kicker .assemble-letter{display:inline-block}
