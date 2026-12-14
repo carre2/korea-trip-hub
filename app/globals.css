@@ -1355,6 +1355,10 @@
   .ad-rail-right { left: calc(50% + 604px); right: auto; }
   .ad-rail .adsbygoogle { display: block; width: 100%; }
 }
+
+/* Backstop: Google Auto Ads / AdSense containers never exceed the viewport width,
+   so a wide ad fill cannot create horizontal scroll on mobile (belt-and-suspenders with body overflow-x:hidden). */
+ins.adsbygoogle, .google-auto-placed { max-width: 100% !important; }
 .vlight { position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,.74); display: flex; align-items: center; justify-content: center; padding: 20px; }
 .vlight-box { position: relative; width: min(92vw, 900px); }
 .vlight-close { position: absolute; top: -16px; right: -12px; width: 40px; height: 40px; border-radius: 999px; border: none; background: var(--surface); color: var(--text); font-size: 1.6rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 12px rgba(0,0,0,.45); z-index: 2; }
