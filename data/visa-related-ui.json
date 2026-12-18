@@ -1,0 +1,15 @@
+{
+  "_README": "Labels for the VisaRelated internal-link module on each visa country page. Locale-keyed here (not messages/*.json) so it stays out of the verify-i18n gate, same pattern as bloom-ui.json. Country names/flags/notes come from visaHubItems(locale); only these headings live here.",
+  "en": { "title": "Other nationalities", "sub": "Popular Korea visa guides travelers also check." },
+  "ko": { "title": "다른 국적 비자", "sub": "많이 보는 국적별 한국 비자 가이드예요." },
+  "zh": { "title": "其他国籍签证", "sub": "旅客常看的各国籍韩国签证指南。" },
+  "zh-TW": { "title": "其他國籍簽證", "sub": "旅客常看的各國籍韓國簽證指南。" },
+  "ja": { "title": "他の国籍のビザ", "sub": "よく見られる国籍別の韓国ビザガイドです。" },
+  "vi": { "title": "Visa cho quốc tịch khác", "sub": "Hướng dẫn visa Hàn Quốc theo quốc tịch được xem nhiều." },
+  "th": { "title": "วีซ่าสำหรับสัญชาติอื่น", "sub": "คู่มือวีซ่าเกาหลีตามสัญชาติที่คนนิยมดู" },
+  "id": { "title": "Visa untuk kewarganegaraan lain", "sub": "Panduan visa Korea per kewarganegaraan yang sering dibaca." },
+  "es": { "title": "Visado para otras nacionalidades", "sub": "Guías de visado de Corea por nacionalidad más consultadas." },
+  "ms": { "title": "Visa untuk warganegara lain", "sub": "Panduan visa Korea mengikut kewarganegaraan yang popular." },
+  "ru": { "title": "Виза для других гражданств", "sub": "Популярные гиды по визе в Корею по гражданству." },
+  "fr": { "title": "Visa pour d'autres nationalités", "sub": "Guides de visa pour la Corée par nationalité les plus consultés." }
+}

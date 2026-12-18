@@ -1,6 +1,6 @@
 {
   "_README": "Facts SSOT. Follows HARNESS.md. Only status:VERIFIED facts render. All numbers/contacts/rules must be grounded here. No invented estimates. VOLATILE facts must show source + verified date + confirm link. claim/notes are the ENGLISH (base-language) display text; translations for other locales live in messages/<locale>.json under `facts`.",
-  "_updated": "2026-11-16",
+  "_updated": "2026-12-18",
   "facts": [
     {
       "id": "keta-exemption",
@@ -75,11 +75,12 @@
       "source": "https://www.e-arrivalcard.go.kr/portal/guide/navigator.do?locale=E",
       "source_name": "Korea Immigration Service — e-Arrival Card",
       "verified": "2026-11-16",
-      "recheck_after": "2026-12-16",
+      "recheck_after": "2027-01-07",
       "status": "VERIFIED",
       "notes": "If required, submit free at e-arrivalcard.go.kr from 3 days before arrival, based on Korean Standard Time. It expires 72 hours after submission or once immigration is completed. Keeping the emailed issuance number is helpful; carrying a printed confirmation is not required. Guide: https://www.e-arrivalcard.go.kr/portal/guide/eacGuide.do",
       "review_log": [
-        "2026-11-12: e-arrivalcard navigator + eacGuide: K-ETA and residence-card holders exempt, visa holders file; from 3 days before arrival (KST); free; expires 72h after submission or on immigration; no printout needed."
+        "2026-11-12: e-arrivalcard navigator + eacGuide: K-ETA and residence-card holders exempt, visa holders file; from 3 days before arrival (KST); free; expires 72h after submission or on immigration; no printout needed.",
+        "2026-12-18: official e-arrivalcard.go.kr serving a scheduled-maintenance notice (Dec 14 2026–Jan 6 2027 KST; paper arrival cards used during the window), so the guide/navigator detail pages were unavailable and the claim detail could not be re-confirmed. Core claims unchanged since 2026-11-16; recheck_after deferred to just after maintenance ends."
       ]
     },
     {
@@ -95,12 +96,13 @@
       },
       "source": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
       "source_name": "Korea Immigration Service · K-ETA eligibility",
-      "verified": "2026-11-16",
-      "recheck_after": "2026-12-16",
+      "verified": "2026-12-18",
+      "recheck_after": "2027-02-16",
       "status": "VERIFIED",
       "notes": "K-ETA-eligible travelers aged 17 and under or 65 and over are exempt from mandatory K-ETA. This does not itself exempt them from the e-Arrival Card. K-ETA costs KRW 10,000 plus the online payment fee and is non-refundable. Current approvals are valid for 3 years or until passport expiry, whichever comes first; this is not the allowed length of each stay. Apply early enough to receive approval before boarding. K-ETA assessment can take more than 72 hours; no approval time or entry is guaranteed. Application rules: https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
       "review_log": [
-        "2026-11-12: k-eta.go.kr eligibility: Malaysia listed, \"Allowed Period of Stay: 03 Months\". Not in the 2026 temporary waiver list (mofa ch-en seq=22)."
+        "2026-11-12: k-eta.go.kr eligibility: Malaysia listed, \"Allowed Period of Stay: 03 Months\". Not in the 2026 temporary waiver list (mofa ch-en seq=22).",
+        "2026-12-18: k-eta.go.kr eligibility page (live) reconfirmed — Malaysia listed, “체류 가능 일자 : 03 Months”. Unchanged."
       ]
     },
     {
@@ -116,12 +118,13 @@
       },
       "source": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
       "source_name": "Korea Immigration Service · K-ETA eligibility",
-      "verified": "2026-11-16",
-      "recheck_after": "2026-12-16",
+      "verified": "2026-12-18",
+      "recheck_after": "2027-02-16",
       "status": "VERIFIED",
       "notes": "K-ETA-eligible travelers aged 17 and under or 65 and over are exempt from mandatory K-ETA. This does not itself exempt them from the e-Arrival Card. K-ETA costs KRW 10,000 plus the online payment fee and is non-refundable. Current approvals are valid for 3 years or until passport expiry, whichever comes first; this is not the allowed length of each stay. Apply early enough to receive approval before boarding. K-ETA assessment can take more than 72 hours; no approval time or entry is guaranteed. Application rules: https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
       "review_log": [
-        "2026-11-12: k-eta.go.kr eligibility: Thailand listed, \"Allowed Period of Stay: 90 Days\". Not in the 2026 temporary waiver list."
+        "2026-11-12: k-eta.go.kr eligibility: Thailand listed, \"Allowed Period of Stay: 90 Days\". Not in the 2026 temporary waiver list.",
+        "2026-12-18: k-eta.go.kr eligibility page (live) reconfirmed — Thailand listed, “체류 가능 일자 : 90 Days”. Unchanged."
       ]
     },
     {
@@ -260,12 +263,13 @@
       },
       "source": "https://www.k-eta.go.kr/portal/guide/viewetaalification.do",
       "source_name": "Korea Immigration Service · K-ETA eligibility",
-      "verified": "2026-11-16",
-      "recheck_after": "2026-12-16",
+      "verified": "2026-12-18",
+      "recheck_after": "2027-02-16",
       "status": "VERIFIED",
       "notes": "K-ETA-eligible travelers aged 17 and under or 65 and over are exempt from mandatory K-ETA. This does not itself exempt them from the e-Arrival Card. K-ETA costs KRW 10,000 plus the online payment fee and is non-refundable. Current approvals are valid for 3 years or until passport expiry, whichever comes first; this is not the allowed length of each stay. Apply early enough to receive approval before boarding. K-ETA assessment can take more than 72 hours; no approval time or entry is guaranteed. Application rules: https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
       "review_log": [
-        "2026-11-12: k-eta.go.kr eligibility: Kazakhstan, 30 days in a row, max 60 days within 180 days. Not in the 2026 temporary waiver list."
+        "2026-11-12: k-eta.go.kr eligibility: Kazakhstan, 30 days in a row, max 60 days within 180 days. Not in the 2026 temporary waiver list.",
+        "2026-12-18: k-eta.go.kr eligibility page (live) reconfirmed — Kazakhstan listed, “30 days in a row, not exceeding 60 days within 180 days”. Unchanged."
       ]
     },
     {

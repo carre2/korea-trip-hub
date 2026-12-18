@@ -5,6 +5,7 @@ import { locales, getMessages, defaultLocale } from "../../../../lib/i18n";
 import { pageMeta, breadcrumbLd, articleLd, faqLd } from "../../../../lib/seo";
 import JsonLd from "../../../../components/JsonLd";
 import VisaCountryGuide from "../../../../components/VisaCountryGuide";
+import VisaRelated from "../../../../components/VisaRelated";
 import PreflightGrid from "../../../../components/PreflightGrid";
 import ResidentApply from "../../../../components/ResidentApply";
 import VisaPhotoSpec from "../../../../components/VisaPhotoSpec";
@@ -100,6 +101,8 @@ export default function VisaCountryPage({ params }) {
           labels={m.visaLocal}
         />
       )}
+
+      <VisaRelated locale={locale} country={params.country} />
 
       <PreflightGrid locale={locale} placement="visa-country" />
 
