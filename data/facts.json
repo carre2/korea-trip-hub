@@ -80,7 +80,8 @@
       "notes": "If required, submit free at e-arrivalcard.go.kr from 3 days before arrival, based on Korean Standard Time. It expires 72 hours after submission or once immigration is completed. Keeping the emailed issuance number is helpful; carrying a printed confirmation is not required. Guide: https://www.e-arrivalcard.go.kr/portal/guide/eacGuide.do",
       "review_log": [
         "2026-11-12: e-arrivalcard navigator + eacGuide: K-ETA and residence-card holders exempt, visa holders file; from 3 days before arrival (KST); free; expires 72h after submission or on immigration; no printout needed.",
-        "2026-12-18: official e-arrivalcard.go.kr serving a scheduled-maintenance notice (Dec 14 2026–Jan 6 2027 KST; paper arrival cards used during the window), so the guide/navigator detail pages were unavailable and the claim detail could not be re-confirmed. Core claims unchanged since 2026-11-16; recheck_after deferred to just after maintenance ends."
+        "2026-12-18: official e-arrivalcard.go.kr serving a scheduled-maintenance notice (Dec 14 2026–Jan 6 2027 KST; paper arrival cards used during the window), so the guide/navigator detail pages were unavailable and the claim detail could not be re-confirmed. Core claims unchanged since 2026-11-16; recheck_after deferred to just after maintenance ends.",
+        "2026-12-18: re-confirmed live on the official e-arrivalcard.go.kr maintenance notice (KR+EN): online EAC system under maintenance 2026-12-14 21:30 KST - 2027-01-06 KST, paper arrival cards used in-flight / on arrival at airport or seaport (times may change). Surfaced to travelers as a build-time-gated banner in EntryGuidance across 12 locales (data/entry-guidance.json maintenance key); banner auto-drops on the first deploy after 2027-01-06. Underlying claim unchanged."
       ]
     },
     {
